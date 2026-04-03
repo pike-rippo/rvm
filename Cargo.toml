@@ -1,0 +1,6 @@
+[workspace]
+members = [
+	"asm", "cmm", "isa", "lsp", "util",
+	"vm"
+]
+

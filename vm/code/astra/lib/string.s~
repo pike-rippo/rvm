@@ -1,0 +1,46 @@
+; strcmp -> %R0: %R0 - %R1
+; %R0: char*
+; %R1: char*
+; %R2: temp
+; %R3: temp
+; %R4: temp
+
+strcmp:
+    LOAD.8 %R2 [%R0]
+    LOAD.8 %R3 [%R1]
+
+    LEA %R4 [%R2 - %R3]
+    JNZ __strcmp_diff
+
+    TEST %R2 %R2
+    JEZ __strcmp_match
+
+    INC %R0
+    INC %R1
+    JMP strcmp
+
+    __strcmp_diff:
+        MOV %R0 %R4
+        RET
+
+    __strcmp_match:
+        MOV %R0 %ZR
+        RET
+
+; strlen -> %R0: length
+; %R0: char*
+; %R1: temp
+; %R2: temp
+
+strlen:
+    MOV %R2 0
+    __strlen_loop:
+        LOAD.8 %R1 [%R0]
+        TEST.8 %R1 %R1
+        JEZ __strlen_end
+        INC %R0
+        INC %R2
+        JMP __strlen_loop
+    __strlen_end:
+        MOV %R0 %R2
+        RET

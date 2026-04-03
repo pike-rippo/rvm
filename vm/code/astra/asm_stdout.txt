@@ -1,0 +1,2540 @@
+
+strcmp: 11
+__strcmp_loop: 27
+__strcmp_ret: 99
+strlen: 120
+__strlen_loop: 134
+__strlen_end: 170
+print: 185
+eprint: 210
+__print_entry: 235
+__print_inner: 262
+__print_inner_loop: 272
+__print_inner_loop_end: 308
+output: 326
+tab: 332
+define: 337
+global_define: 344
+string: 358
+embed64: 365
+if: 373
+else: 376
+when: 383
+while: 388
+loop: 394
+break: 399
+continue: 405
+allocate: 414
+prologue: 423
+epilogue: 432
+v0: 441
+v1: 444
+v2: 447
+v3: 450
+v4: 453
+v5: 456
+v6: 459
+v7: 462
+v8: 465
+v9: 468
+fn: 471
+eq: 474
+not_eq: 477
+greater: 480
+greater_eq: 482
+less: 485
+less_eq: 487
+cmp: 490
+jmp: 495
+jez: 500
+jnz: 505
+jgz: 510
+jgez: 515
+jlz: 521
+jlez: 526
+if_else_label: 532
+if_end_label: 543
+dot_define: 553
+dot_global_define: 562
+dot_string: 578
+dot_embed64: 589
+loop_start_label: 599
+loop_end_label: 613
+prologue_text: 625
+prologue_text1: 647
+prologue_text2: 656
+epilogue_text: 668
+epilogue_text1: 692
+epilogue_text2: 704
+allocate_text: 712
+value_text: 721
+value0_text: 729
+value1_text: 731
+value2_text: 734
+value3_text: 737
+value4_text: 740
+value5_text: 743
+value6_text: 746
+value7_text: 749
+value8_text: 752
+value9_text: 755
+err_expect_filename: 758
+err_cannot_open_file: 782
+err_src_file_overflow: 807
+err_unterminated_string_literal: 829
+err_unterminated_memory_access: 865
+err_expect_left_brace: 900
+err_invalid_operator: 919
+err_expect_fn_name: 944
+err_syntax_error: 967
+err_expect_integer: 988
+err_unknown_anchor: 1018
+err_unknown_operator: 1041
+write: 1066
+__LOOP_START_00000000: 1070
+__IF_ELSE_00000000: 1108
+__LOOP_END_00000000: 1123
+write8: 1128
+__LOOP_START_00000001: 1138
+__LOOP_END_00000001: 1174
+itoa_hex: 1185
+__LOOP_START_00000002: 1199
+__IF_ELSE_00000001: 1251
+__IF_END_00000001: 1257
+__IF_ELSE_00000002: 1301
+__LOOP_END_00000002: 1306
+atoi: 1315
+__LOOP_START_00000003: 1333
+__IF_ELSE_00000003: 1367
+__IF_ELSE_00000004: 1395
+__IF_ELSE_00000005: 1423
+__LOOP_END_00000003: 1458
+parse_op: 1477
+switch1_case1: 1644
+switch1_case2: 1662
+switch1_case3: 1680
+switch1_case4: 1698
+switch1_case5: 1716
+switch1_case6: 1734
+switch1_end: 1741
+skip_loop: 1742
+skip: 1746
+bump: 1797
+__IF_ELSE_00000006: 1841
+__IF_ELSE_00000007: 1869
+__IF_ELSE_00000008: 1897
+__LOOP_START_00000004: 1897
+__IF_ELSE_00000009: 1935
+__IF_ELSE_0000000A: 1963
+__IF_ELSE_0000000B: 1991
+__IF_ELSE_0000000C: 2019
+__IF_ELSE_0000000D: 2047
+__LOOP_END_00000004: 2064
+bump_string: 2073
+__LOOP_START_00000005: 2073
+__IF_ELSE_0000000E: 2139
+__IF_ELSE_0000000F: 2165
+__IF_ELSE_00000010: 2207
+__LOOP_END_00000005: 2212
+bump_char: 2212
+__IF_ELSE_00000011: 2295
+__IF_ELSE_00000012: 2359
+bump_mem: 2360
+__LOOP_START_00000006: 2360
+__IF_ELSE_00000013: 2408
+__IF_ELSE_00000014: 2450
+__LOOP_END_00000006: 2455
+handle_anchor: 2455
+__IF_ELSE_00000015: 2510
+__IF_ELSE_00000016: 2555
+__IF_ELSE_00000017: 2593
+__IF_ELSE_00000018: 2631
+__IF_ELSE_00000019: 2669
+__IF_ELSE_0000001A: 2707
+__IF_ELSE_0000001B: 2745
+__IF_ELSE_0000001C: 2783
+__IF_ELSE_0000001D: 2821
+__IF_ELSE_0000001E: 2859
+__IF_ELSE_0000001F: 2897
+__IF_ELSE_00000020: 2935
+__IF_ELSE_00000021: 2980
+__IF_ELSE_00000022: 3025
+__IF_ELSE_00000023: 3070
+__IF_ELSE_00000024: 3115
+__IF_ELSE_00000025: 3160
+__IF_ELSE_00000026: 3205
+__IF_ELSE_00000027: 3250
+__IF_ELSE_00000028: 3295
+__IF_ELSE_00000029: 3340
+__IF_ELSE_0000002A: 3385
+__IF_ELSE_0000002B: 3430
+__IF_ELSE_0000002C: 3475
+expand_cmp: 3500
+expand_directive: 3550
+__IF_ELSE_0000002D: 3596
+__LOOP_START_00000007: 3596
+__IF_ELSE_0000002E: 3628
+__LOOP_END_00000007: 3687
+expand_string: 3688
+__IF_ELSE_0000002F: 3734
+__LOOP_START_00000008: 3734
+__IF_ELSE_00000030: 3766
+__LOOP_END_00000008: 3816
+expand_embed64: 3817
+__IF_ELSE_00000031: 3863
+__LOOP_START_00000009: 3863
+__IF_ELSE_00000032: 3895
+__LOOP_END_00000009: 3931
+if_read_loop: 3932
+__LOOP_START_0000000A: 3932
+__IF_ELSE_00000034: 3997
+__IF_ELSE_00000033: 4008
+__IF_ELSE_00000035: 4038
+__LOOP_END_0000000A: 4053
+expand_if: 4054
+expand_if_inner: 4114
+__IF_ELSE_00000036: 4164
+expand_else: 4275
+__IF_ELSE_00000037: 4333
+expand_when: 4476
+__LOOP_START_0000000B: 4528
+__IF_ELSE_00000038: 4558
+__LOOP_END_0000000B: 4587
+loop_read_loop: 4587
+__LOOP_START_0000000C: 4587
+__IF_ELSE_00000039: 4635
+__IF_ELSE_0000003A: 4669
+__LOOP_END_0000000C: 4684
+expand_while: 4685
+__IF_ELSE_0000003B: 4860
+expand_loop: 5001
+__IF_ELSE_0000003C: 5144
+expand_break: 5248
+expand_continue: 5281
+expand_fn: 5314
+__IF_ELSE_0000003D: 5360
+__IF_ELSE_0000003E: 5437
+__LOOP_START_0000000D: 5437
+__IF_ELSE_0000003F: 5475
+__IF_ELSE_00000040: 5501
+__LOOP_END_0000000D: 5516
+expand_allocate: 5528
+__IF_ELSE_00000041: 5601
+__LOOP_START_0000000E: 5601
+__IF_ELSE_00000042: 5636
+__IF_ELSE_00000043: 5671
+__IF_ELSE_00000044: 5706
+__IF_ELSE_00000045: 5741
+__IF_ELSE_00000046: 5776
+__IF_ELSE_00000047: 5811
+__IF_ELSE_00000048: 5846
+__IF_ELSE_00000049: 5881
+__IF_ELSE_0000004A: 5916
+__IF_ELSE_0000004B: 5951
+__LOOP_END_0000000E: 5967
+expand_prologue: 5972
+expand_epilogue: 6016
+expand_value: 6060
+main: 6104
+init: 6135
+allocate_token_buffer: 6176
+allocate_src_buffer: 6197
+allocate_out_buffer: 6226
+expand_src_file: 6255
+__IF_ELSE_0000004C: 6311
+__IF_ELSE_0000004D: 6403
+__IF_ELSE_0000004E: 6476
+transpile: 6484
+__LOOP_START_0000000F: 6484
+__IF_ELSE_0000004F: 6520
+__IF_ELSE_00000050: 6558
+__LOOP_END_0000000F: 6563
+emit: 6564
+exit1: 6652
+
+strcmp: 5
+__strcmp_loop: 21
+__strcmp_ret: 79
+strlen: 100
+__strlen_loop: 114
+__strlen_end: 143
+print: 158
+eprint: 177
+__print_entry: 196
+__print_inner: 217
+__print_inner_loop: 227
+__print_inner_loop_end: 257
+output: 275
+tab: 281
+define: 286
+global_define: 293
+string: 307
+embed64: 314
+if: 322
+else: 325
+when: 332
+while: 337
+loop: 343
+break: 348
+continue: 354
+allocate: 363
+prologue: 372
+epilogue: 381
+v0: 390
+v1: 393
+v2: 396
+v3: 399
+v4: 402
+v5: 405
+v6: 408
+v7: 411
+v8: 414
+v9: 417
+fn: 420
+eq: 423
+not_eq: 426
+greater: 429
+greater_eq: 431
+less: 434
+less_eq: 436
+cmp: 439
+jmp: 444
+jez: 449
+jnz: 454
+jgz: 459
+jgez: 464
+jlz: 470
+jlez: 475
+if_else_label: 481
+if_end_label: 492
+dot_define: 502
+dot_global_define: 511
+dot_string: 527
+dot_embed64: 538
+loop_start_label: 548
+loop_end_label: 562
+prologue_text: 574
+prologue_text1: 596
+prologue_text2: 605
+epilogue_text: 617
+epilogue_text1: 641
+epilogue_text2: 653
+allocate_text: 661
+value_text: 670
+value0_text: 678
+value1_text: 680
+value2_text: 683
+value3_text: 686
+value4_text: 689
+value5_text: 692
+value6_text: 695
+value7_text: 698
+value8_text: 701
+value9_text: 704
+err_expect_filename: 707
+err_cannot_open_file: 731
+err_src_file_overflow: 756
+err_unterminated_string_literal: 778
+err_unterminated_memory_access: 814
+err_expect_left_brace: 849
+err_invalid_operator: 868
+err_expect_fn_name: 893
+err_syntax_error: 916
+err_expect_integer: 937
+err_unknown_anchor: 967
+err_unknown_operator: 990
+write: 1015
+__LOOP_START_00000000: 1019
+__IF_ELSE_00000000: 1045
+__LOOP_END_00000000: 1060
+write8: 1065
+__LOOP_START_00000001: 1075
+__LOOP_END_00000001: 1105
+itoa_hex: 1116
+__LOOP_START_00000002: 1130
+__IF_ELSE_00000001: 1170
+__IF_END_00000001: 1176
+__IF_ELSE_00000002: 1208
+__LOOP_END_00000002: 1213
+atoi: 1222
+__LOOP_START_00000003: 1240
+__IF_ELSE_00000003: 1262
+__IF_ELSE_00000004: 1278
+__IF_ELSE_00000005: 1294
+__LOOP_END_00000003: 1329
+parse_op: 1348
+switch1_case1: 1467
+switch1_case2: 1479
+switch1_case3: 1491
+switch1_case4: 1503
+switch1_case5: 1515
+switch1_case6: 1527
+switch1_end: 1534
+skip_loop: 1535
+skip: 1539
+bump: 1590
+__IF_ELSE_00000006: 1622
+__IF_ELSE_00000007: 1638
+__IF_ELSE_00000008: 1654
+__LOOP_START_00000004: 1654
+__IF_ELSE_00000009: 1680
+__IF_ELSE_0000000A: 1696
+__IF_ELSE_0000000B: 1712
+__IF_ELSE_0000000C: 1728
+__IF_ELSE_0000000D: 1744
+__LOOP_END_00000004: 1761
+bump_string: 1770
+__LOOP_START_00000005: 1770
+__IF_ELSE_0000000E: 1830
+__IF_ELSE_0000000F: 1850
+__IF_ELSE_00000010: 1880
+__LOOP_END_00000005: 1885
+bump_char: 1885
+__IF_ELSE_00000011: 1962
+__IF_ELSE_00000012: 2014
+bump_mem: 2015
+__LOOP_START_00000006: 2015
+__IF_ELSE_00000013: 2057
+__IF_ELSE_00000014: 2087
+__LOOP_END_00000006: 2092
+handle_anchor: 2092
+__IF_ELSE_00000015: 2135
+__IF_ELSE_00000016: 2168
+__IF_ELSE_00000017: 2194
+__IF_ELSE_00000018: 2220
+__IF_ELSE_00000019: 2246
+__IF_ELSE_0000001A: 2272
+__IF_ELSE_0000001B: 2298
+__IF_ELSE_0000001C: 2324
+__IF_ELSE_0000001D: 2350
+__IF_ELSE_0000001E: 2376
+__IF_ELSE_0000001F: 2402
+__IF_ELSE_00000020: 2428
+__IF_ELSE_00000021: 2461
+__IF_ELSE_00000022: 2494
+__IF_ELSE_00000023: 2527
+__IF_ELSE_00000024: 2560
+__IF_ELSE_00000025: 2593
+__IF_ELSE_00000026: 2626
+__IF_ELSE_00000027: 2659
+__IF_ELSE_00000028: 2692
+__IF_ELSE_00000029: 2725
+__IF_ELSE_0000002A: 2758
+__IF_ELSE_0000002B: 2791
+__IF_ELSE_0000002C: 2824
+expand_cmp: 2843
+expand_directive: 2893
+__IF_ELSE_0000002D: 2927
+__LOOP_START_00000007: 2927
+__IF_ELSE_0000002E: 2947
+__LOOP_END_00000007: 3006
+expand_string: 3007
+__IF_ELSE_0000002F: 3041
+__LOOP_START_00000008: 3041
+__IF_ELSE_00000030: 3061
+__LOOP_END_00000008: 3111
+expand_embed64: 3112
+__IF_ELSE_00000031: 3146
+__LOOP_START_00000009: 3146
+__IF_ELSE_00000032: 3166
+__LOOP_END_00000009: 3202
+if_read_loop: 3203
+__LOOP_START_0000000A: 3203
+__IF_ELSE_00000034: 3250
+__IF_ELSE_00000033: 3255
+__IF_ELSE_00000035: 3279
+__LOOP_END_0000000A: 3294
+expand_if: 3295
+expand_if_inner: 3355
+__IF_ELSE_00000036: 3393
+expand_else: 3504
+__IF_ELSE_00000037: 3550
+expand_when: 3693
+__LOOP_START_0000000B: 3745
+__IF_ELSE_00000038: 3769
+__LOOP_END_0000000B: 3798
+loop_read_loop: 3798
+__LOOP_START_0000000C: 3798
+__IF_ELSE_00000039: 3834
+__IF_ELSE_0000003A: 3862
+__LOOP_END_0000000C: 3877
+expand_while: 3878
+__IF_ELSE_0000003B: 4041
+expand_loop: 4182
+__IF_ELSE_0000003C: 4313
+expand_break: 4417
+expand_continue: 4450
+expand_fn: 4483
+__IF_ELSE_0000003D: 4517
+__IF_ELSE_0000003E: 4582
+__LOOP_START_0000000D: 4582
+__IF_ELSE_0000003F: 4608
+__IF_ELSE_00000040: 4628
+__LOOP_END_0000000D: 4643
+expand_allocate: 4655
+__IF_ELSE_00000041: 4716
+__LOOP_START_0000000E: 4716
+__IF_ELSE_00000042: 4739
+__IF_ELSE_00000043: 4762
+__IF_ELSE_00000044: 4785
+__IF_ELSE_00000045: 4808
+__IF_ELSE_00000046: 4831
+__IF_ELSE_00000047: 4854
+__IF_ELSE_00000048: 4877
+__IF_ELSE_00000049: 4900
+__IF_ELSE_0000004A: 4923
+__IF_ELSE_0000004B: 4946
+__LOOP_END_0000000E: 4956
+expand_prologue: 4961
+expand_epilogue: 5005
+expand_value: 5049
+main: 5093
+init: 5106
+allocate_token_buffer: 5123
+allocate_src_buffer: 5144
+allocate_out_buffer: 5173
+expand_src_file: 5202
+__IF_ELSE_0000004C: 5246
+__IF_ELSE_0000004D: 5326
+__IF_ELSE_0000004E: 5387
+transpile: 5395
+__LOOP_START_0000000F: 5395
+__IF_ELSE_0000004F: 5425
+__IF_ELSE_00000050: 5451
+__LOOP_END_0000000F: 5456
+emit: 5457
+exit1: 5545
+
+strcmp: 5
+__strcmp_loop: 21
+__strcmp_ret: 79
+strlen: 100
+__strlen_loop: 114
+__strlen_end: 143
+print: 158
+eprint: 177
+__print_entry: 196
+__print_inner: 217
+__print_inner_loop: 227
+__print_inner_loop_end: 257
+output: 275
+tab: 281
+define: 286
+global_define: 293
+string: 307
+embed64: 314
+if: 322
+else: 325
+when: 332
+while: 337
+loop: 343
+break: 348
+continue: 354
+allocate: 363
+prologue: 372
+epilogue: 381
+v0: 390
+v1: 393
+v2: 396
+v3: 399
+v4: 402
+v5: 405
+v6: 408
+v7: 411
+v8: 414
+v9: 417
+fn: 420
+eq: 423
+not_eq: 426
+greater: 429
+greater_eq: 431
+less: 434
+less_eq: 436
+cmp: 439
+jmp: 444
+jez: 449
+jnz: 454
+jgz: 459
+jgez: 464
+jlz: 470
+jlez: 475
+if_else_label: 481
+if_end_label: 492
+dot_define: 502
+dot_global_define: 511
+dot_string: 527
+dot_embed64: 538
+loop_start_label: 548
+loop_end_label: 562
+prologue_text: 574
+prologue_text1: 596
+prologue_text2: 605
+epilogue_text: 617
+epilogue_text1: 641
+epilogue_text2: 653
+allocate_text: 661
+value_text: 670
+value0_text: 678
+value1_text: 680
+value2_text: 683
+value3_text: 686
+value4_text: 689
+value5_text: 692
+value6_text: 695
+value7_text: 698
+value8_text: 701
+value9_text: 704
+err_expect_filename: 707
+err_cannot_open_file: 731
+err_src_file_overflow: 756
+err_unterminated_string_literal: 778
+err_unterminated_memory_access: 814
+err_expect_left_brace: 849
+err_invalid_operator: 868
+err_expect_fn_name: 893
+err_syntax_error: 916
+err_expect_integer: 937
+err_unknown_anchor: 967
+err_unknown_operator: 990
+write: 1015
+__LOOP_START_00000000: 1019
+__IF_ELSE_00000000: 1045
+__LOOP_END_00000000: 1060
+write8: 1065
+__LOOP_START_00000001: 1075
+__LOOP_END_00000001: 1105
+itoa_hex: 1116
+__LOOP_START_00000002: 1130
+__IF_ELSE_00000001: 1170
+__IF_END_00000001: 1176
+__IF_ELSE_00000002: 1208
+__LOOP_END_00000002: 1213
+atoi: 1222
+__LOOP_START_00000003: 1240
+__IF_ELSE_00000003: 1262
+__IF_ELSE_00000004: 1278
+__IF_ELSE_00000005: 1294
+__LOOP_END_00000003: 1329
+parse_op: 1348
+switch1_case1: 1467
+switch1_case2: 1479
+switch1_case3: 1491
+switch1_case4: 1503
+switch1_case5: 1515
+switch1_case6: 1527
+switch1_end: 1534
+skip_loop: 1535
+skip: 1539
+bump: 1590
+__IF_ELSE_00000006: 1622
+__IF_ELSE_00000007: 1638
+__IF_ELSE_00000008: 1654
+__LOOP_START_00000004: 1654
+__IF_ELSE_00000009: 1680
+__IF_ELSE_0000000A: 1696
+__IF_ELSE_0000000B: 1712
+__IF_ELSE_0000000C: 1728
+__IF_ELSE_0000000D: 1744
+__LOOP_END_00000004: 1761
+bump_string: 1770
+__LOOP_START_00000005: 1770
+__IF_ELSE_0000000E: 1830
+__IF_ELSE_0000000F: 1850
+__IF_ELSE_00000010: 1880
+__LOOP_END_00000005: 1885
+bump_char: 1885
+__IF_ELSE_00000011: 1962
+__IF_ELSE_00000012: 2014
+bump_mem: 2015
+__LOOP_START_00000006: 2015
+__IF_ELSE_00000013: 2057
+__IF_ELSE_00000014: 2087
+__LOOP_END_00000006: 2092
+handle_anchor: 2092
+__IF_ELSE_00000015: 2135
+__IF_ELSE_00000016: 2168
+__IF_ELSE_00000017: 2194
+__IF_ELSE_00000018: 2220
+__IF_ELSE_00000019: 2246
+__IF_ELSE_0000001A: 2272
+__IF_ELSE_0000001B: 2298
+__IF_ELSE_0000001C: 2324
+__IF_ELSE_0000001D: 2350
+__IF_ELSE_0000001E: 2376
+__IF_ELSE_0000001F: 2402
+__IF_ELSE_00000020: 2428
+__IF_ELSE_00000021: 2461
+__IF_ELSE_00000022: 2494
+__IF_ELSE_00000023: 2527
+__IF_ELSE_00000024: 2560
+__IF_ELSE_00000025: 2593
+__IF_ELSE_00000026: 2626
+__IF_ELSE_00000027: 2659
+__IF_ELSE_00000028: 2692
+__IF_ELSE_00000029: 2725
+__IF_ELSE_0000002A: 2758
+__IF_ELSE_0000002B: 2791
+__IF_ELSE_0000002C: 2824
+expand_cmp: 2843
+expand_directive: 2893
+__IF_ELSE_0000002D: 2927
+__LOOP_START_00000007: 2927
+__IF_ELSE_0000002E: 2947
+__LOOP_END_00000007: 3006
+expand_string: 3007
+__IF_ELSE_0000002F: 3041
+__LOOP_START_00000008: 3041
+__IF_ELSE_00000030: 3061
+__LOOP_END_00000008: 3111
+expand_embed64: 3112
+__IF_ELSE_00000031: 3146
+__LOOP_START_00000009: 3146
+__IF_ELSE_00000032: 3166
+__LOOP_END_00000009: 3202
+if_read_loop: 3203
+__LOOP_START_0000000A: 3203
+__IF_ELSE_00000034: 3250
+__IF_ELSE_00000033: 3255
+__IF_ELSE_00000035: 3279
+__LOOP_END_0000000A: 3294
+expand_if: 3295
+expand_if_inner: 3355
+__IF_ELSE_00000036: 3393
+expand_else: 3504
+__IF_ELSE_00000037: 3550
+expand_when: 3693
+__LOOP_START_0000000B: 3745
+__IF_ELSE_00000038: 3769
+__LOOP_END_0000000B: 3798
+loop_read_loop: 3798
+__LOOP_START_0000000C: 3798
+__IF_ELSE_00000039: 3834
+__IF_ELSE_0000003A: 3862
+__LOOP_END_0000000C: 3877
+expand_while: 3878
+__IF_ELSE_0000003B: 4041
+expand_loop: 4182
+__IF_ELSE_0000003C: 4313
+expand_break: 4417
+expand_continue: 4450
+expand_fn: 4483
+__IF_ELSE_0000003D: 4517
+__IF_ELSE_0000003E: 4582
+__LOOP_START_0000000D: 4582
+__IF_ELSE_0000003F: 4608
+__IF_ELSE_00000040: 4628
+__LOOP_END_0000000D: 4643
+expand_allocate: 4655
+__IF_ELSE_00000041: 4716
+__LOOP_START_0000000E: 4716
+__IF_ELSE_00000042: 4739
+__IF_ELSE_00000043: 4762
+__IF_ELSE_00000044: 4785
+__IF_ELSE_00000045: 4808
+__IF_ELSE_00000046: 4831
+__IF_ELSE_00000047: 4854
+__IF_ELSE_00000048: 4877
+__IF_ELSE_00000049: 4900
+__IF_ELSE_0000004A: 4923
+__IF_ELSE_0000004B: 4946
+__LOOP_END_0000000E: 4956
+expand_prologue: 4961
+expand_epilogue: 5005
+expand_value: 5049
+main: 5093
+init: 5106
+allocate_token_buffer: 5123
+allocate_src_buffer: 5144
+allocate_out_buffer: 5173
+expand_src_file: 5202
+__IF_ELSE_0000004C: 5246
+__IF_ELSE_0000004D: 5326
+__IF_ELSE_0000004E: 5387
+transpile: 5395
+__LOOP_START_0000000F: 5395
+__IF_ELSE_0000004F: 5425
+__IF_ELSE_00000050: 5451
+__LOOP_END_0000000F: 5456
+emit: 5457
+exit1: 5545
+label_map: {
+    "__strcmp_loop": 21,
+    "v7": 411,
+    "expand_directive": 2893,
+    "__IF_ELSE_00000049": 4900,
+    "__IF_ELSE_0000004D": 5326,
+    "value2_text": 683,
+    "__IF_ELSE_00000000": 1045,
+    "__IF_ELSE_00000021": 2461,
+    "when": 332,
+    "__IF_ELSE_0000001D": 2350,
+    "__LOOP_START_00000000": 1019,
+    "__IF_ELSE_00000001": 1170,
+    "expand_prologue": 4961,
+    "__IF_ELSE_0000003B": 4041,
+    "__LOOP_START_00000004": 1654,
+    "expand_if": 3295,
+    "epilogue_text1": 641,
+    "expand_continue": 4450,
+    "expand_cmp": 2843,
+    "err_src_file_overflow": 756,
+    "__IF_ELSE_00000006": 1622,
+    "__IF_ELSE_0000004B": 4946,
+    "prologue_text": 574,
+    "allocate_src_buffer": 5144,
+    "__IF_ELSE_0000002C": 2824,
+    "v0": 390,
+    "value_text": 670,
+    "__LOOP_END_00000002": 1213,
+    "allocate_text": 661,
+    "__IF_ELSE_0000001C": 2324,
+    "__IF_ELSE_00000028": 2692,
+    "__LOOP_END_00000008": 3111,
+    "v3": 399,
+    "bump_mem": 2015,
+    "v1": 393,
+    "__print_entry": 196,
+    "__LOOP_START_00000003": 1240,
+    "allocate_token_buffer": 5123,
+    "bump": 1590,
+    "switch1_case2": 1479,
+    "jmp": 444,
+    "dot_embed64": 538,
+    "__print_inner_loop_end": 257,
+    "__LOOP_END_00000003": 1329,
+    "if": 322,
+    "jgez": 464,
+    "__IF_ELSE_00000027": 2659,
+    "__IF_ELSE_0000000B": 1712,
+    "__LOOP_END_0000000D": 4643,
+    "__IF_ELSE_00000035": 3279,
+    "while": 337,
+    "err_expect_filename": 707,
+    "__print_inner_loop": 227,
+    "__IF_ELSE_0000002E": 2947,
+    "dot_global_define": 511,
+    "__LOOP_END_0000000E": 4956,
+    "string": 307,
+    "greater_eq": 431,
+    "strcmp": 5,
+    "err_expect_integer": 937,
+    "v8": 414,
+    "v4": 402,
+    "__LOOP_END_00000000": 1060,
+    "skip_loop": 1535,
+    "__IF_ELSE_00000015": 2135,
+    "switch1_case3": 1491,
+    "__IF_ELSE_00000036": 3393,
+    "loop_read_loop": 3798,
+    "cmp": 439,
+    "value7_text": 698,
+    "__LOOP_START_00000009": 3146,
+    "__LOOP_START_0000000B": 3745,
+    "__IF_ELSE_00000046": 4831,
+    "__IF_ELSE_0000000D": 1744,
+    "define": 286,
+    "__IF_ELSE_0000003D": 4517,
+    "__IF_ELSE_00000038": 3769,
+    "__IF_ELSE_0000004F": 5425,
+    "__IF_ELSE_00000025": 2593,
+    "switch1_case1": 1467,
+    "__LOOP_START_00000005": 1770,
+    "if_end_label": 492,
+    "fn": 420,
+    "write": 1015,
+    "err_expect_left_brace": 849,
+    "__IF_ELSE_00000014": 2087,
+    "err_unknown_anchor": 967,
+    "__IF_ELSE_00000031": 3146,
+    "__LOOP_START_0000000E": 4716,
+    "err_unterminated_memory_access": 814,
+    "__print_inner": 217,
+    "__IF_ELSE_00000003": 1262,
+    "__IF_ELSE_00000012": 2014,
+    "switch1_case4": 1503,
+    "bump_string": 1770,
+    "__IF_ELSE_00000037": 3550,
+    "epilogue_text2": 653,
+    "__LOOP_START_00000001": 1075,
+    "__IF_ELSE_00000023": 2527,
+    "__IF_ELSE_00000044": 4785,
+    "allocate": 363,
+    "tab": 281,
+    "expand_string": 3007,
+    "__IF_ELSE_00000042": 4739,
+    "__IF_ELSE_00000024": 2560,
+    "output": 275,
+    "err_expect_fn_name": 893,
+    "expand_break": 4417,
+    "epilogue_text": 617,
+    "__IF_ELSE_00000040": 4628,
+    "prologue": 372,
+    "jlez": 475,
+    "__LOOP_END_0000000A": 3294,
+    "__LOOP_START_0000000F": 5395,
+    "dot_string": 527,
+    "skip": 1539,
+    "expand_if_inner": 3355,
+    "__strlen_end": 143,
+    "jez": 449,
+    "__IF_ELSE_00000043": 4762,
+    "v6": 408,
+    "expand_fn": 4483,
+    "__IF_ELSE_00000030": 3061,
+    "v2": 396,
+    "prologue_text2": 605,
+    "value6_text": 695,
+    "__IF_ELSE_00000009": 1680,
+    "eprint": 177,
+    "__IF_ELSE_00000047": 4854,
+    "main": 5093,
+    "init": 5106,
+    "__IF_ELSE_00000050": 5451,
+    "value3_text": 686,
+    "value4_text": 689,
+    "epilogue": 381,
+    "__LOOP_START_00000008": 3041,
+    "__IF_ELSE_00000022": 2494,
+    "__LOOP_END_0000000B": 3798,
+    "__IF_ELSE_00000041": 4716,
+    "embed64": 314,
+    "not_eq": 426,
+    "itoa_hex": 1116,
+    "err_unknown_operator": 990,
+    "__IF_ELSE_00000007": 1638,
+    "__IF_ELSE_0000000C": 1728,
+    "value8_text": 701,
+    "__IF_ELSE_00000020": 2428,
+    "loop": 343,
+    "print": 158,
+    "if_else_label": 481,
+    "value1_text": 680,
+    "transpile": 5395,
+    "expand_epilogue": 5005,
+    "bump_char": 1885,
+    "switch1_case6": 1527,
+    "continue": 354,
+    "__IF_ELSE_00000011": 1962,
+    "__IF_ELSE_00000019": 2246,
+    "expand_src_file": 5202,
+    "__IF_ELSE_0000000A": 1696,
+    "jlz": 470,
+    "less_eq": 436,
+    "__IF_ELSE_0000001A": 2272,
+    "__LOOP_START_00000007": 2927,
+    "__LOOP_END_00000004": 1761,
+    "__LOOP_END_00000005": 1885,
+    "__LOOP_END_00000007": 3006,
+    "__IF_ELSE_0000002A": 2758,
+    "global_define": 293,
+    "__IF_ELSE_00000029": 2725,
+    "__IF_ELSE_0000004C": 5246,
+    "strlen": 100,
+    "__LOOP_END_0000000C": 3877,
+    "__IF_ELSE_00000033": 3255,
+    "break": 348,
+    "value0_text": 678,
+    "prologue_text1": 596,
+    "expand_when": 3693,
+    "eq": 423,
+    "__IF_ELSE_00000026": 2626,
+    "expand_loop": 4182,
+    "loop_end_label": 562,
+    "write8": 1065,
+    "switch1_case5": 1515,
+    "__IF_ELSE_00000013": 2057,
+    "__IF_ELSE_00000018": 2220,
+    "__strlen_loop": 114,
+    "__IF_ELSE_0000001B": 2298,
+    "err_unterminated_string_literal": 778,
+    "else": 325,
+    "__IF_ELSE_00000010": 1880,
+    "__IF_ELSE_0000002B": 2791,
+    "atoi": 1222,
+    "__LOOP_END_00000009": 3202,
+    "__IF_ELSE_0000003A": 3862,
+    "err_syntax_error": 916,
+    "__IF_ELSE_00000005": 1294,
+    "__IF_ELSE_00000008": 1654,
+    "__IF_ELSE_00000039": 3834,
+    "expand_value": 5049,
+    "__LOOP_START_00000002": 1130,
+    "v5": 405,
+    "v9": 417,
+    "__LOOP_END_0000000F": 5456,
+    "switch1_end": 1534,
+    "value9_text": 704,
+    "value5_text": 692,
+    "parse_op": 1348,
+    "__IF_ELSE_00000048": 4877,
+    "__IF_ELSE_00000045": 4808,
+    "__IF_ELSE_0000000F": 1850,
+    "__IF_ELSE_00000002": 1208,
+    "err_invalid_operator": 868,
+    "jnz": 454,
+    "expand_embed64": 3112,
+    "jgz": 459,
+    "__IF_ELSE_0000003E": 4582,
+    "emit": 5457,
+    "__LOOP_START_0000000C": 3798,
+    "allocate_out_buffer": 5173,
+    "loop_start_label": 548,
+    "__IF_ELSE_0000004E": 5387,
+    "__IF_ELSE_0000000E": 1830,
+    "__LOOP_START_00000006": 2015,
+    "err_cannot_open_file": 731,
+    "exit1": 5545,
+    "__LOOP_START_0000000D": 4582,
+    "__IF_ELSE_00000004": 1278,
+    "__IF_END_00000001": 1176,
+    "__IF_ELSE_0000001E": 2376,
+    "__IF_ELSE_0000003C": 4313,
+    "expand_while": 3878,
+    "__IF_ELSE_00000017": 2194,
+    "less": 434,
+    "__IF_ELSE_00000034": 3250,
+    "__strcmp_ret": 79,
+    "__LOOP_END_00000001": 1105,
+    "__IF_ELSE_0000001F": 2402,
+    "__IF_ELSE_0000002F": 3041,
+    "__LOOP_START_0000000A": 3203,
+    "if_read_loop": 3203,
+    "expand_allocate": 4655,
+    "dot_define": 502,
+    "handle_anchor": 2092,
+    "expand_else": 3504,
+    "__IF_ELSE_0000004A": 4923,
+    "__IF_ELSE_0000003F": 4608,
+    "__IF_ELSE_00000016": 2168,
+    "__IF_ELSE_00000032": 3166,
+    "__IF_ELSE_0000002D": 2927,
+    "greater": 429,
+    "__LOOP_END_00000006": 2092,
+}
+inst: Una { opcode: 48, label: "main" }
+inst: Label("strcmp")
+strcmp: 5
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 })))
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 })))
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 4 })))
+inst: Label("__strcmp_loop")
+__strcmp_loop: 21
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 2 }), RegInd(Register { value: 0 })))
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 3 }), RegInd(Register { value: 1 })))
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 2 })))
+inst: Other(Sub(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 3 })))
+inst: Una { opcode: 50, label: "__strcmp_ret" }
+inst: Other(Test(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Reg(Register { value: 2 })))
+inst: Una { opcode: 49, label: "__strcmp_ret" }
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Una { opcode: 48, label: "__strcmp_loop" }
+inst: Label("__strcmp_ret")
+__strcmp_ret: 79
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 128 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 4 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Ret)
+inst: Label("strlen")
+strlen: 100
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Imm8(0)))
+inst: Label("__strlen_loop")
+__strlen_loop: 114
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 2 }), RegInd(Register { value: 0 })))
+inst: Other(Test(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Reg(Register { value: 2 })))
+inst: Una { opcode: 49, label: "__strlen_end" }
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Una { opcode: 48, label: "__strlen_loop" }
+inst: Label("__strlen_end")
+__strlen_end: 143
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 1 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Ret)
+inst: Label("print")
+print: 158
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Imm8(1)))
+inst: Call { opcode: 64, label: "__print_entry" }
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Ret)
+inst: Label("eprint")
+eprint: 177
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Imm8(2)))
+inst: Call { opcode: 64, label: "__print_entry" }
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Ret)
+inst: Label("__print_entry")
+__print_entry: 196
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 })))
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 })))
+inst: Call { opcode: 64, label: "__print_inner" }
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 })))
+inst: Other(Ret)
+inst: Label("__print_inner")
+__print_inner: 217
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 }), Imm8(0)))
+inst: Label("__print_inner_loop")
+__print_inner_loop: 227
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 2 }), RegInd(Register { value: 0 })))
+inst: Other(Test(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 2 }), Reg(Register { value: 2 })))
+inst: Una { opcode: 49, label: "__print_inner_loop_end" }
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 })))
+inst: Una { opcode: 48, label: "__print_inner_loop" }
+inst: Label("__print_inner_loop_end")
+__print_inner_loop_end: 257
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(4)))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 })))
+inst: Other(Syscall)
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 2 })))
+inst: Other(Ret)
+inst: Label("output")
+output: 275
+inst: String([111, 117, 116, 46, 115, 0])
+inst: Label("tab")
+tab: 281
+inst: String([32, 32, 32, 32, 0])
+inst: Label("define")
+define: 286
+inst: String([100, 101, 102, 105, 110, 101, 0])
+inst: Label("global_define")
+global_define: 293
+inst: String([103, 108, 111, 98, 97, 108, 95, 100, 101, 102, 105, 110, 101, 0])
+inst: Label("string")
+string: 307
+inst: String([115, 116, 114, 105, 110, 103, 0])
+inst: Label("embed64")
+embed64: 314
+inst: String([101, 109, 98, 101, 100, 54, 52, 0])
+inst: Label("if")
+if: 322
+inst: String([105, 102, 0])
+inst: Label("else")
+else: 325
+inst: String([125, 101, 108, 115, 101, 123, 0])
+inst: Label("when")
+when: 332
+inst: String([119, 104, 101, 110, 0])
+inst: Label("while")
+while: 337
+inst: String([119, 104, 105, 108, 101, 0])
+inst: Label("loop")
+loop: 343
+inst: String([108, 111, 111, 112, 0])
+inst: Label("break")
+break: 348
+inst: String([98, 114, 101, 97, 107, 0])
+inst: Label("continue")
+continue: 354
+inst: String([99, 111, 110, 116, 105, 110, 117, 101, 0])
+inst: Label("allocate")
+allocate: 363
+inst: String([97, 108, 108, 111, 99, 97, 116, 101, 0])
+inst: Label("prologue")
+prologue: 372
+inst: String([112, 114, 111, 108, 111, 103, 117, 101, 0])
+inst: Label("epilogue")
+epilogue: 381
+inst: String([101, 112, 105, 108, 111, 103, 117, 101, 0])
+inst: Label("v0")
+v0: 390
+inst: String([118, 48, 0])
+inst: Label("v1")
+v1: 393
+inst: String([118, 49, 0])
+inst: Label("v2")
+v2: 396
+inst: String([118, 50, 0])
+inst: Label("v3")
+v3: 399
+inst: String([118, 51, 0])
+inst: Label("v4")
+v4: 402
+inst: String([118, 52, 0])
+inst: Label("v5")
+v5: 405
+inst: String([118, 53, 0])
+inst: Label("v6")
+v6: 408
+inst: String([118, 54, 0])
+inst: Label("v7")
+v7: 411
+inst: String([118, 55, 0])
+inst: Label("v8")
+v8: 414
+inst: String([118, 56, 0])
+inst: Label("v9")
+v9: 417
+inst: String([118, 57, 0])
+inst: Label("fn")
+fn: 420
+inst: String([102, 110, 0])
+inst: Label("eq")
+eq: 423
+inst: String([61, 61, 0])
+inst: Label("not_eq")
+not_eq: 426
+inst: String([33, 61, 0])
+inst: Label("greater")
+greater: 429
+inst: String([62, 0])
+inst: Label("greater_eq")
+greater_eq: 431
+inst: String([62, 61, 0])
+inst: Label("less")
+less: 434
+inst: String([60, 0])
+inst: Label("less_eq")
+less_eq: 436
+inst: String([60, 61, 0])
+inst: Label("cmp")
+cmp: 439
+inst: String([67, 77, 80, 32, 0])
+inst: Label("jmp")
+jmp: 444
+inst: String([74, 77, 80, 32, 0])
+inst: Label("jez")
+jez: 449
+inst: String([74, 69, 90, 32, 0])
+inst: Label("jnz")
+jnz: 454
+inst: String([74, 78, 90, 32, 0])
+inst: Label("jgz")
+jgz: 459
+inst: String([74, 71, 90, 32, 0])
+inst: Label("jgez")
+jgez: 464
+inst: String([74, 71, 69, 90, 32, 0])
+inst: Label("jlz")
+jlz: 470
+inst: String([74, 76, 90, 32, 0])
+inst: Label("jlez")
+jlez: 475
+inst: String([74, 76, 69, 90, 32, 0])
+inst: Label("if_else_label")
+if_else_label: 481
+inst: String([95, 95, 73, 70, 95, 69, 76, 83, 69, 95, 0])
+inst: Label("if_end_label")
+if_end_label: 492
+inst: String([95, 95, 73, 70, 95, 69, 78, 68, 95, 0])
+inst: Label("dot_define")
+dot_define: 502
+inst: String([46, 100, 101, 102, 105, 110, 101, 32, 0])
+inst: Label("dot_global_define")
+dot_global_define: 511
+inst: String([46, 103, 108, 111, 98, 97, 108, 95, 100, 101, 102, 105, 110, 101, 32, 0])
+inst: Label("dot_string")
+dot_string: 527
+inst: String([58, 32, 46, 115, 116, 114, 105, 110, 103, 32, 0])
+inst: Label("dot_embed64")
+dot_embed64: 538
+inst: String([46, 101, 109, 98, 101, 100, 54, 52, 32, 0])
+inst: Label("loop_start_label")
+loop_start_label: 548
+inst: String([95, 95, 76, 79, 79, 80, 95, 83, 84, 65, 82, 84, 95, 0])
+inst: Label("loop_end_label")
+loop_end_label: 562
+inst: String([95, 95, 76, 79, 79, 80, 95, 69, 78, 68, 95, 0])
+inst: Label("prologue_text")
+prologue_text: 574
+inst: String([10, 80, 85, 83, 72, 32, 37, 70, 80, 10, 77, 79, 86, 32, 37, 70, 80, 32, 37, 83, 80, 0])
+inst: Label("prologue_text1")
+prologue_text1: 596
+inst: String([80, 85, 83, 72, 32, 37, 70, 80, 0])
+inst: Label("prologue_text2")
+prologue_text2: 605
+inst: String([77, 79, 86, 32, 37, 70, 80, 32, 37, 83, 80, 0])
+inst: Label("epilogue_text")
+epilogue_text: 617
+inst: String([77, 79, 86, 32, 37, 83, 80, 32, 37, 70, 80, 10, 80, 79, 80, 32, 37, 70, 80, 10, 82, 69, 84, 0])
+inst: Label("epilogue_text1")
+epilogue_text1: 641
+inst: String([77, 79, 86, 32, 37, 83, 80, 32, 37, 70, 80, 0])
+inst: Label("epilogue_text2")
+epilogue_text2: 653
+inst: String([80, 79, 80, 32, 37, 70, 80, 0])
+inst: Label("allocate_text")
+allocate_text: 661
+inst: String([83, 85, 66, 32, 37, 83, 80, 32, 0])
+inst: Label("value_text")
+value_text: 670
+inst: String([91, 37, 70, 80, 32, 45, 32, 0])
+inst: Label("value0_text")
+value0_text: 678
+inst: String([56, 0])
+inst: Label("value1_text")
+value1_text: 680
+inst: String([49, 54, 0])
+inst: Label("value2_text")
+value2_text: 683
+inst: String([50, 52, 0])
+inst: Label("value3_text")
+value3_text: 686
+inst: String([51, 50, 0])
+inst: Label("value4_text")
+value4_text: 689
+inst: String([52, 48, 0])
+inst: Label("value5_text")
+value5_text: 692
+inst: String([52, 56, 0])
+inst: Label("value6_text")
+value6_text: 695
+inst: String([53, 54, 0])
+inst: Label("value7_text")
+value7_text: 698
+inst: String([54, 52, 0])
+inst: Label("value8_text")
+value8_text: 701
+inst: String([55, 50, 0])
+inst: Label("value9_text")
+value9_text: 704
+inst: String([56, 48, 0])
+inst: Label("err_expect_filename")
+err_expect_filename: 707
+inst: String([101, 114, 114, 111, 114, 58, 32, 101, 120, 112, 101, 99, 116, 32, 102, 105, 108, 101, 110, 97, 109, 101, 10, 0])
+inst: Label("err_cannot_open_file")
+err_cannot_open_file: 731
+inst: String([101, 114, 114, 111, 114, 58, 32, 99, 97, 110, 110, 111, 116, 32, 111, 112, 101, 110, 32, 102, 105, 108, 101, 10, 0])
+inst: Label("err_src_file_overflow")
+err_src_file_overflow: 756
+inst: String([101, 114, 114, 111, 114, 58, 32, 102, 105, 108, 101, 32, 111, 118, 101, 114, 102, 108, 111, 119, 10, 0])
+inst: Label("err_unterminated_string_literal")
+err_unterminated_string_literal: 778
+inst: String([101, 114, 114, 111, 114, 58, 32, 117, 110, 116, 101, 114, 109, 105, 110, 97, 116, 101, 100, 32, 115, 116, 114, 105, 110, 103, 32, 108, 105, 116, 101, 114, 97, 108, 10, 0])
+inst: Label("err_unterminated_memory_access")
+err_unterminated_memory_access: 814
+inst: String([101, 114, 114, 111, 114, 58, 32, 117, 110, 116, 101, 114, 109, 105, 110, 97, 116, 101, 100, 32, 109, 101, 109, 111, 114, 121, 32, 97, 99, 99, 101, 115, 115, 10, 0])
+inst: Label("err_expect_left_brace")
+err_expect_left_brace: 849
+inst: String([101, 114, 114, 111, 114, 58, 32, 101, 120, 112, 101, 99, 116, 32, 39, 123, 39, 10, 0])
+inst: Label("err_invalid_operator")
+err_invalid_operator: 868
+inst: String([101, 114, 114, 111, 114, 58, 32, 105, 110, 118, 97, 108, 105, 100, 32, 111, 112, 101, 114, 97, 116, 111, 114, 10, 0])
+inst: Label("err_expect_fn_name")
+err_expect_fn_name: 893
+inst: String([101, 114, 114, 111, 114, 58, 32, 101, 120, 112, 101, 99, 116, 32, 102, 110, 32, 110, 97, 109, 101, 10, 0])
+inst: Label("err_syntax_error")
+err_syntax_error: 916
+inst: String([101, 114, 114, 111, 114, 58, 32, 115, 121, 110, 116, 97, 120, 32, 101, 114, 114, 111, 114, 10, 0])
+inst: Label("err_expect_integer")
+err_expect_integer: 937
+inst: String([115, 121, 110, 116, 97, 120, 32, 101, 114, 114, 111, 114, 58, 32, 101, 120, 112, 101, 99, 116, 32, 105, 110, 116, 101, 103, 101, 114, 10, 0])
+inst: Label("err_unknown_anchor")
+err_unknown_anchor: 967
+inst: String([101, 114, 114, 111, 114, 58, 32, 117, 110, 107, 110, 111, 119, 110, 32, 97, 110, 99, 104, 111, 114, 10, 0])
+inst: Label("err_unknown_operator")
+err_unknown_operator: 990
+inst: String([101, 114, 114, 111, 114, 58, 32, 117, 110, 107, 110, 111, 119, 110, 32, 111, 112, 101, 114, 97, 116, 111, 114, 10, 0])
+inst: Label("write")
+write: 1015
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Label("__LOOP_START_00000000")
+__LOOP_START_00000000: 1019
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 1 }), RegInd(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Other(Test(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Reg(Register { value: 1 })))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000000" }
+inst: Una { opcode: 48, label: "__LOOP_END_00000000" }
+inst: Label("__IF_ELSE_00000000")
+__IF_ELSE_00000000: 1045
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Reg(Register { value: 1 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Una { opcode: 48, label: "__LOOP_START_00000000" }
+inst: Label("__LOOP_END_00000000")
+__LOOP_END_00000000: 1060
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Ret)
+inst: Label("write8")
+write8: 1065
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Imm8(0)))
+inst: Label("__LOOP_START_00000001")
+__LOOP_START_00000001: 1075
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Imm8(8)))
+inst: Una { opcode: 52, label: "__LOOP_END_00000001" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, Sipb(Register { value: 30 }, Register { value: 1 }, 0), Sipb(Register { value: 0 }, Register { value: 1 }, 0)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Una { opcode: 48, label: "__LOOP_START_00000001" }
+inst: Label("__LOOP_END_00000001")
+__LOOP_END_00000001: 1105
+inst: Other(Add(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 }), Imm8(8)))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Ret)
+inst: Label("itoa_hex")
+itoa_hex: 1116
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 })))
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 }), Imm8(28)))
+inst: Label("__LOOP_START_00000002")
+__LOOP_START_00000002: 1130
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Reg(Register { value: 0 })))
+inst: Other(Shr(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Reg(Register { value: 3 })))
+inst: Other(And(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Imm8(15)))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Imm8(10)))
+inst: Una { opcode: 53, label: "__IF_ELSE_00000001" }
+inst: Other(Add(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Imm8(55)))
+inst: Una { opcode: 48, label: "__IF_END_00000001" }
+inst: Label("__IF_ELSE_00000001")
+__IF_ELSE_00000001: 1170
+inst: Other(Add(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Imm8(48)))
+inst: Label("__IF_END_00000001")
+__IF_END_00000001: 1176
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 1 }), Reg(Register { value: 2 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Sub(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 }), Imm8(4)))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 }), Imm8(0)))
+inst: Una { opcode: 52, label: "__IF_ELSE_00000002" }
+inst: Una { opcode: 48, label: "__LOOP_END_00000002" }
+inst: Label("__IF_ELSE_00000002")
+__IF_ELSE_00000002: 1208
+inst: Una { opcode: 48, label: "__LOOP_START_00000002" }
+inst: Label("__LOOP_END_00000002")
+__LOOP_END_00000002: 1213
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 })))
+inst: Other(Ret)
+inst: Label("atoi")
+atoi: 1222
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 })))
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Imm8(0)))
+inst: Label("__LOOP_START_00000003")
+__LOOP_START_00000003: 1240
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 2 }), RegInd(Register { value: 0 })))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000003" }
+inst: Una { opcode: 48, label: "__LOOP_END_00000003" }
+inst: Label("__IF_ELSE_00000003")
+__IF_ELSE_00000003: 1262
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Imm8(48)))
+inst: Una { opcode: 52, label: "__IF_ELSE_00000004" }
+inst: Una { opcode: 48, label: "__LOOP_END_00000003" }
+inst: Label("__IF_ELSE_00000004")
+__IF_ELSE_00000004: 1278
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Imm8(57)))
+inst: Una { opcode: 54, label: "__IF_ELSE_00000005" }
+inst: Una { opcode: 48, label: "__LOOP_END_00000003" }
+inst: Label("__IF_ELSE_00000005")
+__IF_ELSE_00000005: 1294
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 }), RegRel(Register { value: 2 }, -48)))
+inst: Other(Mul(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Imm8(10)))
+inst: Other(Add(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Reg(Register { value: 3 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Una { opcode: 48, label: "__LOOP_START_00000003" }
+inst: Label("__LOOP_END_00000003")
+__LOOP_END_00000003: 1329
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 1 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 })))
+inst: Other(Ret)
+inst: Label("parse_op")
+parse_op: 1348
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Reg(Register { value: 10 })))
+inst: Call { opcode: 64, label: "bump" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "eq" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Una { opcode: 49, label: "switch1_case1" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "not_eq" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Una { opcode: 49, label: "switch1_case2" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "greater" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Una { opcode: 49, label: "switch1_case3" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "greater_eq" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Una { opcode: 49, label: "switch1_case4" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "less" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Una { opcode: 49, label: "switch1_case5" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "less_eq" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Una { opcode: 49, label: "switch1_case6" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_unknown_operator" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "parse_op" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("switch1_case1")
+switch1_case1: 1467
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "jnz" }
+inst: Una { opcode: 48, label: "switch1_end" }
+inst: Label("switch1_case2")
+switch1_case2: 1479
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "jez" }
+inst: Una { opcode: 48, label: "switch1_end" }
+inst: Label("switch1_case3")
+switch1_case3: 1491
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "jlez" }
+inst: Una { opcode: 48, label: "switch1_end" }
+inst: Label("switch1_case4")
+switch1_case4: 1503
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "jlz" }
+inst: Una { opcode: 48, label: "switch1_end" }
+inst: Label("switch1_case5")
+switch1_case5: 1515
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "jgez" }
+inst: Una { opcode: 48, label: "switch1_end" }
+inst: Label("switch1_case6")
+switch1_case6: 1527
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "jgz" }
+inst: Label("switch1_end")
+switch1_end: 1534
+inst: Other(Ret)
+inst: Label("skip_loop")
+skip_loop: 1535
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 })))
+inst: Label("skip")
+skip: 1539
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(32)))
+inst: Una { opcode: 49, label: "skip_loop" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(10)))
+inst: Una { opcode: 49, label: "skip_loop" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(9)))
+inst: Una { opcode: 49, label: "skip_loop" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(13)))
+inst: Una { opcode: 49, label: "skip_loop" }
+inst: Other(Ret)
+inst: Label("bump")
+bump: 1590
+inst: Call { opcode: 64, label: "skip" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 29 }), Imm8(0)))
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(34)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000006" }
+inst: Call { opcode: 64, label: "bump_string" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000006")
+__IF_ELSE_00000006: 1622
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(39)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000007" }
+inst: Call { opcode: 64, label: "bump_char" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000007")
+__IF_ELSE_00000007: 1638
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(91)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000008" }
+inst: Call { opcode: 64, label: "bump_mem" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000008")
+__IF_ELSE_00000008: 1654
+inst: Label("__LOOP_START_00000004")
+__LOOP_START_00000004: 1654
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 })))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(32)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000009" }
+inst: Una { opcode: 48, label: "__LOOP_END_00000004" }
+inst: Label("__IF_ELSE_00000009")
+__IF_ELSE_00000009: 1680
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(10)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000000A" }
+inst: Una { opcode: 48, label: "__LOOP_END_00000004" }
+inst: Label("__IF_ELSE_0000000A")
+__IF_ELSE_0000000A: 1696
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(13)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000000B" }
+inst: Una { opcode: 48, label: "__LOOP_END_00000004" }
+inst: Label("__IF_ELSE_0000000B")
+__IF_ELSE_0000000B: 1712
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(9)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000000C" }
+inst: Una { opcode: 48, label: "__LOOP_END_00000004" }
+inst: Label("__IF_ELSE_0000000C")
+__IF_ELSE_0000000C: 1728
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000000D" }
+inst: Una { opcode: 48, label: "__LOOP_END_00000004" }
+inst: Label("__IF_ELSE_0000000D")
+__IF_ELSE_0000000D: 1744
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, Sipb(Register { value: 10 }, Register { value: 29 }, 0), Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 29 })))
+inst: Una { opcode: 48, label: "__LOOP_START_00000004" }
+inst: Label("__LOOP_END_00000004")
+__LOOP_END_00000004: 1761
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, Sipb(Register { value: 10 }, Register { value: 29 }, 0), Imm8(0)))
+inst: Other(Ret)
+inst: Label("bump_string")
+bump_string: 1770
+inst: Label("__LOOP_START_00000005")
+__LOOP_START_00000005: 1770
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 })))
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, Sipb(Register { value: 10 }, Register { value: 29 }, 0), Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 29 })))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(92)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000000E" }
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 })))
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, Sipb(Register { value: 10 }, Register { value: 29 }, 0), Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 29 })))
+inst: Una { opcode: 48, label: "__LOOP_START_00000005" }
+inst: Label("__IF_ELSE_0000000E")
+__IF_ELSE_0000000E: 1830
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(34)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000000F" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, Sipb(Register { value: 10 }, Register { value: 29 }, 0), Imm8(0)))
+inst: Other(Ret)
+inst: Label("__IF_ELSE_0000000F")
+__IF_ELSE_0000000F: 1850
+inst: Other(Test(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 0 })))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000010" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_unterminated_string_literal" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "bump_string" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_00000010")
+__IF_ELSE_00000010: 1880
+inst: Una { opcode: 48, label: "__LOOP_START_00000005" }
+inst: Label("__LOOP_END_00000005")
+__LOOP_END_00000005: 1885
+inst: Label("bump_char")
+bump_char: 1885
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 })))
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, Sipb(Register { value: 10 }, Register { value: 29 }, 0), Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 29 })))
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 })))
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, Sipb(Register { value: 10 }, Register { value: 29 }, 0), Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 29 })))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(92)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000011" }
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 })))
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, Sipb(Register { value: 10 }, Register { value: 29 }, 0), Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 29 })))
+inst: Label("__IF_ELSE_00000011")
+__IF_ELSE_00000011: 1962
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 })))
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, Sipb(Register { value: 10 }, Register { value: 29 }, 0), Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 29 })))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(39)))
+inst: Una { opcode: 49, label: "__IF_ELSE_00000012" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_unterminated_string_literal" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "bump_char" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_00000012")
+__IF_ELSE_00000012: 2014
+inst: Other(Ret)
+inst: Label("bump_mem")
+bump_mem: 2015
+inst: Label("__LOOP_START_00000006")
+__LOOP_START_00000006: 2015
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 })))
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, Sipb(Register { value: 10 }, Register { value: 29 }, 0), Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 29 })))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(93)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000013" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, Sipb(Register { value: 10 }, Register { value: 29 }, 0), Imm8(0)))
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000013")
+__IF_ELSE_00000013: 2057
+inst: Other(Test(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 0 })))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000014" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_unterminated_memory_access" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "bump_string" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_00000014")
+__IF_ELSE_00000014: 2087
+inst: Una { opcode: 48, label: "__LOOP_START_00000006" }
+inst: Label("__LOOP_END_00000006")
+__LOOP_END_00000006: 2092
+inst: Label("handle_anchor")
+handle_anchor: 2092
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Reg(Register { value: 10 })))
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "define" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000015" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 28 }), label: "dot_define" }
+inst: Call { opcode: 64, label: "expand_directive" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000015")
+__IF_ELSE_00000015: 2135
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "global_define" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000016" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 28 }), label: "dot_global_define" }
+inst: Call { opcode: 64, label: "expand_directive" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000016")
+__IF_ELSE_00000016: 2168
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "string" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000017" }
+inst: Call { opcode: 64, label: "expand_string" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000017")
+__IF_ELSE_00000017: 2194
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "embed64" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000018" }
+inst: Call { opcode: 64, label: "expand_embed64" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000018")
+__IF_ELSE_00000018: 2220
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "if" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000019" }
+inst: Call { opcode: 64, label: "expand_if" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000019")
+__IF_ELSE_00000019: 2246
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "when" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000001A" }
+inst: Call { opcode: 64, label: "expand_when" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_0000001A")
+__IF_ELSE_0000001A: 2272
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "while" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000001B" }
+inst: Call { opcode: 64, label: "expand_while" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_0000001B")
+__IF_ELSE_0000001B: 2298
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "loop" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000001C" }
+inst: Call { opcode: 64, label: "expand_loop" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_0000001C")
+__IF_ELSE_0000001C: 2324
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "break" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000001D" }
+inst: Call { opcode: 64, label: "expand_break" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_0000001D")
+__IF_ELSE_0000001D: 2350
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "continue" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000001E" }
+inst: Call { opcode: 64, label: "expand_continue" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_0000001E")
+__IF_ELSE_0000001E: 2376
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "fn" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000001F" }
+inst: Call { opcode: 64, label: "expand_fn" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_0000001F")
+__IF_ELSE_0000001F: 2402
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "allocate" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000020" }
+inst: Call { opcode: 64, label: "expand_allocate" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000020")
+__IF_ELSE_00000020: 2428
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "prologue" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000021" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "prologue" }
+inst: Call { opcode: 64, label: "expand_prologue" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000021")
+__IF_ELSE_00000021: 2461
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "epilogue" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000022" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "epilogue" }
+inst: Call { opcode: 64, label: "expand_epilogue" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000022")
+__IF_ELSE_00000022: 2494
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "v0" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000023" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value0_text" }
+inst: Call { opcode: 64, label: "expand_value" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000023")
+__IF_ELSE_00000023: 2527
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "v1" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000024" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value1_text" }
+inst: Call { opcode: 64, label: "expand_value" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000024")
+__IF_ELSE_00000024: 2560
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "v2" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000025" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value2_text" }
+inst: Call { opcode: 64, label: "expand_value" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000025")
+__IF_ELSE_00000025: 2593
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "v3" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000026" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value3_text" }
+inst: Call { opcode: 64, label: "expand_value" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000026")
+__IF_ELSE_00000026: 2626
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "v4" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000027" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value4_text" }
+inst: Call { opcode: 64, label: "expand_value" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000027")
+__IF_ELSE_00000027: 2659
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "v5" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000028" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value5_text" }
+inst: Call { opcode: 64, label: "expand_value" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000028")
+__IF_ELSE_00000028: 2692
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "v6" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000029" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value6_text" }
+inst: Call { opcode: 64, label: "expand_value" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_00000029")
+__IF_ELSE_00000029: 2725
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "v7" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000002A" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value7_text" }
+inst: Call { opcode: 64, label: "expand_value" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_0000002A")
+__IF_ELSE_0000002A: 2758
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "v8" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000002B" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value8_text" }
+inst: Call { opcode: 64, label: "expand_value" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_0000002B")
+__IF_ELSE_0000002B: 2791
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "v9" }
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000002C" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value9_text" }
+inst: Call { opcode: 64, label: "expand_value" }
+inst: Other(Ret)
+inst: Label("__IF_ELSE_0000002C")
+__IF_ELSE_0000002C: 2824
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_unknown_anchor" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "handle_anchor" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("expand_cmp")
+expand_cmp: 2843
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "cmp" }
+inst: Call { opcode: 64, label: "write" }
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 10 })))
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(32)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 10 })))
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Ret)
+inst: Label("expand_directive")
+expand_directive: 2893
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 10 }), Imm8(123)))
+inst: Una { opcode: 49, label: "__IF_ELSE_0000002D" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_expect_left_brace" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "expand_directive" }
+inst: Una { opcode: 50, label: "exit1" }
+inst: Label("__IF_ELSE_0000002D")
+__IF_ELSE_0000002D: 2927
+inst: Label("__LOOP_START_00000007")
+__LOOP_START_00000007: 2927
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 10 }), Imm8(125)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000002E" }
+inst: Una { opcode: 48, label: "__LOOP_END_00000007" }
+inst: Label("__IF_ELSE_0000002E")
+__IF_ELSE_0000002E: 2947
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 28 })))
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 10 })))
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(32)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 10 })))
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Una { opcode: 48, label: "__LOOP_START_00000007" }
+inst: Label("__LOOP_END_00000007")
+__LOOP_END_00000007: 3006
+inst: Other(Ret)
+inst: Label("expand_string")
+expand_string: 3007
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 10 }), Imm8(123)))
+inst: Una { opcode: 49, label: "__IF_ELSE_0000002F" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_expect_left_brace" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "expand_string" }
+inst: Una { opcode: 50, label: "exit1" }
+inst: Label("__IF_ELSE_0000002F")
+__IF_ELSE_0000002F: 3041
+inst: Label("__LOOP_START_00000008")
+__LOOP_START_00000008: 3041
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 10 }), Imm8(125)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000030" }
+inst: Una { opcode: 48, label: "__LOOP_END_00000008" }
+inst: Label("__IF_ELSE_00000030")
+__IF_ELSE_00000030: 3061
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 10 })))
+inst: Call { opcode: 64, label: "write" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "dot_string" }
+inst: Call { opcode: 64, label: "write" }
+inst: Call { opcode: 64, label: "bump_string" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 10 })))
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Una { opcode: 48, label: "__LOOP_START_00000008" }
+inst: Label("__LOOP_END_00000008")
+__LOOP_END_00000008: 3111
+inst: Other(Ret)
+inst: Label("expand_embed64")
+expand_embed64: 3112
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 10 }), Imm8(123)))
+inst: Una { opcode: 49, label: "__IF_ELSE_00000031" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_expect_left_brace" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "expand_embed64" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_00000031")
+__IF_ELSE_00000031: 3146
+inst: Label("__LOOP_START_00000009")
+__LOOP_START_00000009: 3146
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 10 }), Imm8(125)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000032" }
+inst: Una { opcode: 48, label: "__LOOP_END_00000009" }
+inst: Label("__IF_ELSE_00000032")
+__IF_ELSE_00000032: 3166
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "dot_embed64" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 10 })))
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Una { opcode: 48, label: "__LOOP_START_00000009" }
+inst: Label("__LOOP_END_00000009")
+__LOOP_END_00000009: 3202
+inst: Other(Ret)
+inst: Label("if_read_loop")
+if_read_loop: 3203
+inst: Label("__LOOP_START_0000000A")
+__LOOP_START_0000000A: 3203
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(125)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000033" }
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 29 }), Imm8(1)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000034" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Una { opcode: 48, label: "__LOOP_END_0000000A" }
+inst: Label("__IF_ELSE_00000034")
+__IF_ELSE_00000034: 3250
+inst: Una { opcode: 48, label: "expand_else" }
+inst: Label("__IF_ELSE_00000033")
+__IF_ELSE_00000033: 3255
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 })))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(64)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000035" }
+inst: Call { opcode: 64, label: "handle_anchor" }
+inst: Una { opcode: 48, label: "__LOOP_START_0000000A" }
+inst: Label("__IF_ELSE_00000035")
+__IF_ELSE_00000035: 3279
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Una { opcode: 48, label: "__LOOP_START_0000000A" }
+inst: Label("__LOOP_END_0000000A")
+__LOOP_END_0000000A: 3294
+inst: Other(Ret)
+inst: Label("expand_if")
+expand_if: 3295
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 131 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 131 }), Reg(Register { value: 130 })))
+inst: Other(Sub(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 130 }), Imm8(8)))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 27 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 27 })))
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "itoa_hex" }
+inst: Call { opcode: 64, label: "parse_op" }
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Call { opcode: 64, label: "expand_cmp" }
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Label("expand_if_inner")
+expand_if_inner: 3355
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 10 }), Imm8(123)))
+inst: Una { opcode: 49, label: "__IF_ELSE_00000036" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_expect_left_brace" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "expand_if" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_00000036")
+__IF_ELSE_00000036: 3393
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Call { opcode: 64, label: "write" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "if_else_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "write8" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Call { opcode: 64, label: "if_read_loop" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "if_else_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "write8" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(58)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 130 }), Reg(Register { value: 131 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 131 })))
+inst: Other(Ret)
+inst: Label("expand_else")
+expand_else: 3504
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "else" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Reg(Register { value: 10 })))
+inst: Call { opcode: 64, label: "strcmp" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Una { opcode: 49, label: "__IF_ELSE_00000037" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_syntax_error" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "expand_else" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_00000037")
+__IF_ELSE_00000037: 3550
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "jmp" }
+inst: Call { opcode: 64, label: "write" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "if_end_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "write8" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "if_else_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "write8" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(58)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Call { opcode: 64, label: "if_read_loop" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "if_end_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "write8" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(58)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 130 }), Reg(Register { value: 131 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 131 })))
+inst: Other(Ret)
+inst: Label("expand_when")
+expand_when: 3693
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 131 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 131 }), Reg(Register { value: 130 })))
+inst: Other(Sub(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 130 }), Imm8(8)))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 27 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 27 })))
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "itoa_hex" }
+inst: Call { opcode: 64, label: "parse_op" }
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Label("__LOOP_START_0000000B")
+__LOOP_START_0000000B: 3745
+inst: Call { opcode: 64, label: "skip" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 31 }), Imm8(123)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000038" }
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Una { opcode: 48, label: "expand_if_inner" }
+inst: Label("__IF_ELSE_00000038")
+__IF_ELSE_00000038: 3769
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 10 })))
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(32)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Una { opcode: 48, label: "__LOOP_START_0000000B" }
+inst: Label("__LOOP_END_0000000B")
+__LOOP_END_0000000B: 3798
+inst: Label("loop_read_loop")
+loop_read_loop: 3798
+inst: Label("__LOOP_START_0000000C")
+__LOOP_START_0000000C: 3798
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 })))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(125)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000039" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Una { opcode: 48, label: "__LOOP_END_0000000C" }
+inst: Label("__IF_ELSE_00000039")
+__IF_ELSE_00000039: 3834
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(64)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000003A" }
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 25 })))
+inst: Call { opcode: 64, label: "handle_anchor" }
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 25 })))
+inst: Una { opcode: 48, label: "__LOOP_START_0000000C" }
+inst: Label("__IF_ELSE_0000003A")
+__IF_ELSE_0000003A: 3862
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Una { opcode: 48, label: "__LOOP_START_0000000C" }
+inst: Label("__LOOP_END_0000000C")
+__LOOP_END_0000000C: 3877
+inst: Other(Ret)
+inst: Label("expand_while")
+expand_while: 3878
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 131 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 131 }), Reg(Register { value: 130 })))
+inst: Other(Sub(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 130 }), Imm8(8)))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 26 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 26 })))
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "itoa_hex" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 25 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "parse_op" }
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "loop_start_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "write8" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(58)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Call { opcode: 64, label: "expand_cmp" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 31 }), Imm8(123)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000003B" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_expect_left_brace" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "expand_while" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_0000003B")
+__IF_ELSE_0000003B: 4041
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Call { opcode: 64, label: "write" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "loop_end_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "write8" }
+inst: Call { opcode: 64, label: "loop_read_loop" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "jmp" }
+inst: Call { opcode: 64, label: "write" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "loop_start_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "write8" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "loop_end_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "write8" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(58)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 130 }), Reg(Register { value: 131 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 131 })))
+inst: Other(Ret)
+inst: Label("expand_loop")
+expand_loop: 4182
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 131 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 131 }), Reg(Register { value: 130 })))
+inst: Other(Sub(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 130 }), Imm8(8)))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 26 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 26 })))
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "itoa_hex" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 25 }), RegRel(Register { value: 131 }, -8)))
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "loop_start_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "write8" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(58)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 10 }), Imm8(123)))
+inst: Una { opcode: 49, label: "__IF_ELSE_0000003C" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_expect_left_brace" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "expand_while" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_0000003C")
+__IF_ELSE_0000003C: 4313
+inst: Call { opcode: 64, label: "loop_read_loop" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "jmp" }
+inst: Call { opcode: 64, label: "write" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "loop_start_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "write8" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "loop_end_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -8)))
+inst: Call { opcode: 64, label: "write8" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(58)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 130 }), Reg(Register { value: 131 })))
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 131 })))
+inst: Other(Ret)
+inst: Label("expand_break")
+expand_break: 4417
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "jmp" }
+inst: Call { opcode: 64, label: "write" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "loop_end_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 25 })))
+inst: Call { opcode: 64, label: "write8" }
+inst: Other(Ret)
+inst: Label("expand_continue")
+expand_continue: 4450
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "jmp" }
+inst: Call { opcode: 64, label: "write" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "loop_start_label" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 25 })))
+inst: Call { opcode: 64, label: "write8" }
+inst: Other(Ret)
+inst: Label("expand_fn")
+expand_fn: 4483
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 10 }), Imm8(123)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000003D" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_expect_fn_name" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "expand_fn" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_0000003D")
+__IF_ELSE_0000003D: 4517
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 10 })))
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(58)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "prologue_text" }
+inst: Call { opcode: 64, label: "write" }
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Cmp(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 10 }), Imm8(123)))
+inst: Una { opcode: 49, label: "__IF_ELSE_0000003E" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_expect_left_brace" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "expand_fn" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_0000003E")
+__IF_ELSE_0000003E: 4582
+inst: Label("__LOOP_START_0000000D")
+__LOOP_START_0000000D: 4582
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 })))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(125)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000003F" }
+inst: Una { opcode: 48, label: "__LOOP_END_0000000D" }
+inst: Label("__IF_ELSE_0000003F")
+__IF_ELSE_0000003F: 4608
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(64)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000040" }
+inst: Call { opcode: 64, label: "handle_anchor" }
+inst: Una { opcode: 48, label: "__LOOP_START_0000000D" }
+inst: Label("__IF_ELSE_00000040")
+__IF_ELSE_00000040: 4628
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Una { opcode: 48, label: "__LOOP_START_0000000D" }
+inst: Label("__LOOP_END_0000000D")
+__LOOP_END_0000000D: 4643
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "epilogue_text" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Ret)
+inst: Label("expand_allocate")
+expand_allocate: 4655
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "allocate_text" }
+inst: Call { opcode: 64, label: "write" }
+inst: Call { opcode: 64, label: "bump" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 10 })))
+inst: Call { opcode: 64, label: "atoi" }
+inst: Other(Test(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 0 })))
+inst: Other(Test(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 0 })))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000041" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_expect_integer" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "expand_allocate" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_00000041")
+__IF_ELSE_00000041: 4716
+inst: Label("__LOOP_START_0000000E")
+__LOOP_START_0000000E: 4716
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(1)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000042" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value0_text" }
+inst: Una { opcode: 48, label: "__LOOP_END_0000000E" }
+inst: Label("__IF_ELSE_00000042")
+__IF_ELSE_00000042: 4739
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(2)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000043" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value1_text" }
+inst: Una { opcode: 48, label: "__LOOP_END_0000000E" }
+inst: Label("__IF_ELSE_00000043")
+__IF_ELSE_00000043: 4762
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(3)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000044" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value2_text" }
+inst: Una { opcode: 48, label: "__LOOP_END_0000000E" }
+inst: Label("__IF_ELSE_00000044")
+__IF_ELSE_00000044: 4785
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(4)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000045" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value3_text" }
+inst: Una { opcode: 48, label: "__LOOP_END_0000000E" }
+inst: Label("__IF_ELSE_00000045")
+__IF_ELSE_00000045: 4808
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(5)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000046" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value4_text" }
+inst: Una { opcode: 48, label: "__LOOP_END_0000000E" }
+inst: Label("__IF_ELSE_00000046")
+__IF_ELSE_00000046: 4831
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(6)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000047" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value5_text" }
+inst: Una { opcode: 48, label: "__LOOP_END_0000000E" }
+inst: Label("__IF_ELSE_00000047")
+__IF_ELSE_00000047: 4854
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(7)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000048" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value6_text" }
+inst: Una { opcode: 48, label: "__LOOP_END_0000000E" }
+inst: Label("__IF_ELSE_00000048")
+__IF_ELSE_00000048: 4877
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(8)))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000049" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value7_text" }
+inst: Una { opcode: 48, label: "__LOOP_END_0000000E" }
+inst: Label("__IF_ELSE_00000049")
+__IF_ELSE_00000049: 4900
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(9)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000004A" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value8_text" }
+inst: Una { opcode: 48, label: "__LOOP_END_0000000E" }
+inst: Label("__IF_ELSE_0000004A")
+__IF_ELSE_0000004A: 4923
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(10)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000004B" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value9_text" }
+inst: Una { opcode: 48, label: "__LOOP_END_0000000E" }
+inst: Label("__IF_ELSE_0000004B")
+__IF_ELSE_0000004B: 4946
+inst: Una { opcode: 48, label: "__LOOP_END_0000000E" }
+inst: Una { opcode: 48, label: "__LOOP_START_0000000E" }
+inst: Label("__LOOP_END_0000000E")
+__LOOP_END_0000000E: 4956
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Ret)
+inst: Label("expand_prologue")
+expand_prologue: 4961
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "prologue_text1" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "tab" }
+inst: Call { opcode: 64, label: "write" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "prologue_text2" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Ret)
+inst: Label("expand_epilogue")
+expand_epilogue: 5005
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "epilogue_text1" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(10)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "tab" }
+inst: Call { opcode: 64, label: "write" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "epilogue_text2" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Ret)
+inst: Label("expand_value")
+expand_value: 5049
+inst: Other(Push(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "value_text" }
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Pop(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 })))
+inst: Call { opcode: 64, label: "write" }
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(93)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Imm8(32)))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Other(Ret)
+inst: Label("main")
+main: 5093
+inst: Call { opcode: 64, label: "init" }
+inst: Call { opcode: 64, label: "transpile" }
+inst: Call { opcode: 64, label: "emit" }
+inst: Other(Halt)
+inst: Label("init")
+init: 5106
+inst: Call { opcode: 64, label: "allocate_token_buffer" }
+inst: Call { opcode: 64, label: "allocate_src_buffer" }
+inst: Call { opcode: 64, label: "allocate_out_buffer" }
+inst: Call { opcode: 64, label: "expand_src_file" }
+inst: Other(Ret)
+inst: Label("allocate_token_buffer")
+allocate_token_buffer: 5123
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(16)))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Imm16(256)))
+inst: Other(Syscall)
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 10 }), Reg(Register { value: 0 })))
+inst: Other(Ret)
+inst: Label("allocate_src_buffer")
+allocate_src_buffer: 5144
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(17)))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Imm32(65536)))
+inst: Other(Syscall)
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 11 }), Reg(Register { value: 0 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 }), Reg(Register { value: 0 })))
+inst: Other(Ret)
+inst: Label("allocate_out_buffer")
+allocate_out_buffer: 5173
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(17)))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Imm32(65536)))
+inst: Other(Syscall)
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 12 }), Reg(Register { value: 0 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 }), Reg(Register { value: 0 })))
+inst: Other(Ret)
+inst: Label("expand_src_file")
+expand_src_file: 5202
+inst: Other(Load(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -8)))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(2)))
+inst: Una { opcode: 49, label: "__IF_ELSE_0000004C" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_expect_filename" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "expand_src_file" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_0000004C")
+__IF_ELSE_0000004C: 5246
+inst: Other(Load(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), RegRel(Register { value: 131 }, -16)))
+inst: Call { opcode: 64, label: "strlen" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Reg(Register { value: 0 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(1)))
+inst: Other(Load(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), RegRel(Register { value: 131 }, -16)))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 }), Imm8(0)))
+inst: Other(Syscall)
+inst: Other(Cmp(Modifier { signed: Signed, width: Byte }, Reg(Register { value: 0 }), Imm8(255)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000004D" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_cannot_open_file" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "expand_src_file" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_0000004D")
+__IF_ELSE_0000004D: 5326
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Reg(Register { value: 0 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(3)))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Reg(Register { value: 31 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 }), Imm32(65536)))
+inst: Other(Syscall)
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm32(65536)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000004E" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 0 }), label: "err_src_file_overflow" }
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "expand_src_file" }
+inst: Una { opcode: 48, label: "exit1" }
+inst: Label("__IF_ELSE_0000004E")
+__IF_ELSE_0000004E: 5387
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(2)))
+inst: Other(Syscall)
+inst: Other(Ret)
+inst: Label("transpile")
+transpile: 5395
+inst: Label("__LOOP_START_0000000F")
+__LOOP_START_0000000F: 5395
+inst: Other(Load(Modifier { signed: Unsigned, width: Byte }, Reg(Register { value: 0 }), RegInd(Register { value: 31 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 31 })))
+inst: Other(Cmp(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(64)))
+inst: Una { opcode: 50, label: "__IF_ELSE_0000004F" }
+inst: Call { opcode: 64, label: "handle_anchor" }
+inst: Una { opcode: 48, label: "__LOOP_START_0000000F" }
+inst: Label("__IF_ELSE_0000004F")
+__IF_ELSE_0000004F: 5425
+inst: Other(Store(Modifier { signed: Unsigned, width: Byte }, RegInd(Register { value: 30 }), Reg(Register { value: 0 })))
+inst: Other(Inc(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 30 })))
+inst: Other(Test(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Reg(Register { value: 0 })))
+inst: Una { opcode: 50, label: "__IF_ELSE_00000050" }
+inst: Una { opcode: 48, label: "__LOOP_END_0000000F" }
+inst: Label("__IF_ELSE_00000050")
+__IF_ELSE_00000050: 5451
+inst: Una { opcode: 48, label: "__LOOP_START_0000000F" }
+inst: Label("__LOOP_END_0000000F")
+__LOOP_END_0000000F: 5456
+inst: Other(Ret)
+inst: Label("emit")
+emit: 5457
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(1)))
+inst: Bin { opcode: 1, operand: Reg(Register { value: 1 }), label: "output" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Imm8(5)))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 }), Imm8(1)))
+inst: Other(Or(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 }), Imm8(64)))
+inst: Other(Or(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 }), Imm16(512)))
+inst: Other(Syscall)
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 1 }), Reg(Register { value: 0 })))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(4)))
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 2 }), Reg(Register { value: 12 })))
+inst: Other(Lea(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 3 }), Dsimb(Register { value: 30 }, Register { value: 12 }, 0, -1)))
+inst: Other(Syscall)
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(2)))
+inst: Other(Syscall)
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(0)))
+inst: Other(Ret)
+inst: Label("exit1")
+exit1: 5545
+inst: Call { opcode: 64, label: "eprint" }
+inst: Other(Mov(Modifier { signed: Unsigned, width: QWord }, Reg(Register { value: 0 }), Imm8(1)))
+inst: Other(Halt)
+Output(size: 5556): [48, 2, 18, 229, 19, 6, 6, 0, 1, 6, 6, 0, 2, 6, 6, 0, 3, 6, 6, 0, 4, 5, 0, 0, 2, 2, 0, 5, 0, 0, 3, 2, 1, 6, 6, 0, 0, 1, 6, 0, 0, 0, 2, 17, 6, 0, 0, 0, 3, 50, 0, 17, 79, 24, 6, 0, 2, 0, 2, 49, 0, 17, 79, 7, 6, 0, 0, 25, 6, 0, 0, 25, 6, 0, 1, 48, 0, 17, 21, 7, 6, 0, 128, 7, 6, 0, 4, 7, 6, 0, 3, 7, 6, 0, 2, 7, 6, 0, 1, 65, 6, 6, 0, 1, 6, 6, 0, 2, 1, 6, 0, 1, 17, 0, 5, 0, 0, 2, 2, 0, 24, 6, 0, 2, 0, 2, 49, 2, 18, 143, 0, 25, 6, 0, 0, 25, 6, 0, 1, 48, 0, 17, 114, 1, 6, 0, 0, 0, 1, 7, 6, 0, 2, 7, 6, 0, 1, 65, 6, 6, 0, 1, 1, 6, 0, 1, 17, 1, 64, 18, 196, 0, 7, 6, 0, 1, 65, 6, 6, 0, 1, 1, 6, 0, 1, 17, 2, 64, 18, 196, 0, 7, 6, 0, 1, 65, 6, 6, 0, 2, 6, 6, 0, 3, 64, 18, 217, 0, 7, 6, 0, 3, 7, 6, 0, 2, 65, 6, 6, 0, 0, 1, 6, 0, 3, 17, 0, 5, 0, 0, 2, 2, 0, 24, 0, 0, 2, 0, 2, 49, 2, 18, 1, 1, 25, 6, 0, 0, 25, 6, 0, 3, 48, 2, 18, 227, 0, 1, 6, 0, 0, 17, 4, 7, 6, 0, 2, 240, 1, 6, 0, 0, 0, 2, 65, 111, 117, 116, 46, 115, 0, 32, 32, 32, 32, 0, 100, 101, 102, 105, 110, 101, 0, 103, 108, 111, 98, 97, 108, 95, 100, 101, 102, 105, 110, 101, 0, 115, 116, 114, 105, 110, 103, 0, 101, 109, 98, 101, 100, 54, 52, 0, 105, 102, 0, 125, 101, 108, 115, 101, 123, 0, 119, 104, 101, 110, 0, 119, 104, 105, 108, 101, 0, 108, 111, 111, 112, 0, 98, 114, 101, 97, 107, 0, 99, 111, 110, 116, 105, 110, 117, 101, 0, 97, 108, 108, 111, 99, 97, 116, 101, 0, 112, 114, 111, 108, 111, 103, 117, 101, 0, 101, 112, 105, 108, 111, 103, 117, 101, 0, 118, 48, 0, 118, 49, 0, 118, 50, 0, 118, 51, 0, 118, 52, 0, 118, 53, 0, 118, 54, 0, 118, 55, 0, 118, 56, 0, 118, 57, 0, 102, 110, 0, 61, 61, 0, 33, 61, 0, 62, 0, 62, 61, 0, 60, 0, 60, 61, 0, 67, 77, 80, 32, 0, 74, 77, 80, 32, 0, 74, 69, 90, 32, 0, 74, 78, 90, 32, 0, 74, 71, 90, 32, 0, 74, 71, 69, 90, 32, 0, 74, 76, 90, 32, 0, 74, 76, 69, 90, 32, 0, 95, 95, 73, 70, 95, 69, 76, 83, 69, 95, 0, 95, 95, 73, 70, 95, 69, 78, 68, 95, 0, 46, 100, 101, 102, 105, 110, 101, 32, 0, 46, 103, 108, 111, 98, 97, 108, 95, 100, 101, 102, 105, 110, 101, 32, 0, 58, 32, 46, 115, 116, 114, 105, 110, 103, 32, 0, 46, 101, 109, 98, 101, 100, 54, 52, 32, 0, 95, 95, 76, 79, 79, 80, 95, 83, 84, 65, 82, 84, 95, 0, 95, 95, 76, 79, 79, 80, 95, 69, 78, 68, 95, 0, 10, 80, 85, 83, 72, 32, 37, 70, 80, 10, 77, 79, 86, 32, 37, 70, 80, 32, 37, 83, 80, 0, 80, 85, 83, 72, 32, 37, 70, 80, 0, 77, 79, 86, 32, 37, 70, 80, 32, 37, 83, 80, 0, 77, 79, 86, 32, 37, 83, 80, 32, 37, 70, 80, 10, 80, 79, 80, 32, 37, 70, 80, 10, 82, 69, 84, 0, 77, 79, 86, 32, 37, 83, 80, 32, 37, 70, 80, 0, 80, 79, 80, 32, 37, 70, 80, 0, 83, 85, 66, 32, 37, 83, 80, 32, 0, 91, 37, 70, 80, 32, 45, 32, 0, 56, 0, 49, 54, 0, 50, 52, 0, 51, 50, 0, 52, 48, 0, 52, 56, 0, 53, 54, 0, 54, 52, 0, 55, 50, 0, 56, 48, 0, 101, 114, 114, 111, 114, 58, 32, 101, 120, 112, 101, 99, 116, 32, 102, 105, 108, 101, 110, 97, 109, 101, 10, 0, 101, 114, 114, 111, 114, 58, 32, 99, 97, 110, 110, 111, 116, 32, 111, 112, 101, 110, 32, 102, 105, 108, 101, 10, 0, 101, 114, 114, 111, 114, 58, 32, 102, 105, 108, 101, 32, 111, 118, 101, 114, 102, 108, 111, 119, 10, 0, 101, 114, 114, 111, 114, 58, 32, 117, 110, 116, 101, 114, 109, 105, 110, 97, 116, 101, 100, 32, 115, 116, 114, 105, 110, 103, 32, 108, 105, 116, 101, 114, 97, 108, 10, 0, 101, 114, 114, 111, 114, 58, 32, 117, 110, 116, 101, 114, 109, 105, 110, 97, 116, 101, 100, 32, 109, 101, 109, 111, 114, 121, 32, 97, 99, 99, 101, 115, 115, 10, 0, 101, 114, 114, 111, 114, 58, 32, 101, 120, 112, 101, 99, 116, 32, 39, 123, 39, 10, 0, 101, 114, 114, 111, 114, 58, 32, 105, 110, 118, 97, 108, 105, 100, 32, 111, 112, 101, 114, 97, 116, 111, 114, 10, 0, 101, 114, 114, 111, 114, 58, 32, 101, 120, 112, 101, 99, 116, 32, 102, 110, 32, 110, 97, 109, 101, 10, 0, 101, 114, 114, 111, 114, 58, 32, 115, 121, 110, 116, 97, 120, 32, 101, 114, 114, 111, 114, 10, 0, 115, 121, 110, 116, 97, 120, 32, 101, 114, 114, 111, 114, 58, 32, 101, 120, 112, 101, 99, 116, 32, 105, 110, 116, 101, 103, 101, 114, 10, 0, 101, 114, 114, 111, 114, 58, 32, 117, 110, 107, 110, 111, 119, 110, 32, 97, 110, 99, 104, 111, 114, 10, 0, 101, 114, 114, 111, 114, 58, 32, 117, 110, 107, 110, 111, 119, 110, 32, 111, 112, 101, 114, 97, 116, 111, 114, 10, 0, 6, 6, 0, 1, 5, 0, 0, 1, 2, 0, 25, 6, 0, 0, 24, 6, 0, 1, 0, 1, 50, 2, 18, 21, 4, 48, 2, 18, 36, 4, 4, 0, 2, 30, 0, 1, 25, 6, 0, 30, 48, 2, 18, 251, 3, 7, 6, 0, 1, 65, 6, 6, 0, 1, 1, 6, 0, 1, 17, 0, 23, 6, 0, 1, 17, 8, 52, 2, 18, 81, 4, 4, 0, 4, 30, 1, 0, 4, 0, 1, 0, 25, 6, 0, 1, 48, 2, 18, 51, 4, 16, 6, 0, 30, 17, 8, 7, 6, 0, 1, 65, 6, 6, 0, 2, 6, 6, 0, 3, 1, 6, 0, 3, 17, 28, 1, 6, 0, 2, 0, 0, 22, 6, 0, 2, 0, 3, 32, 6, 0, 2, 17, 15, 23, 6, 0, 2, 17, 10, 53, 2, 18, 146, 4, 16, 6, 0, 2, 17, 55, 48, 2, 18, 152, 4, 16, 6, 0, 2, 17, 48, 4, 0, 2, 1, 0, 2, 25, 6, 0, 1, 17, 6, 0, 3, 17, 4, 23, 6, 0, 3, 17, 0, 52, 2, 18, 184, 4, 48, 2, 18, 189, 4, 48, 2, 18, 106, 4, 7, 6, 0, 3, 7, 6, 0, 2, 65, 6, 6, 0, 1, 6, 6, 0, 2, 6, 6, 0, 3, 1, 6, 0, 1, 17, 0, 5, 0, 0, 2, 2, 0, 23, 6, 0, 2, 17, 0, 50, 2, 18, 238, 4, 48, 2, 18, 49, 5, 23, 6, 0, 2, 17, 48, 52, 2, 18, 254, 4, 48, 2, 18, 49, 5, 23, 6, 0, 2, 17, 57, 54, 2, 18, 14, 5, 48, 2, 18, 49, 5, 3, 6, 0, 3, 3, 2, 208, 255, 255, 255, 255, 255, 255, 255, 18, 6, 0, 1, 17, 10, 16, 6, 0, 1, 0, 3, 25, 6, 0, 0, 48, 2, 18, 216, 4, 1, 6, 0, 0, 0, 1, 7, 6, 0, 3, 7, 6, 0, 2, 7, 6, 0, 1, 65, 1, 6, 0, 1, 0, 10, 64, 18, 54, 6, 1, 2, 0, 0, 18, 167, 1, 64, 17, 5, 49, 2, 18, 187, 5, 1, 2, 0, 0, 18, 170, 1, 64, 17, 5, 49, 2, 18, 199, 5, 1, 2, 0, 0, 18, 173, 1, 64, 17, 5, 49, 2, 18, 211, 5, 1, 2, 0, 0, 18, 175, 1, 64, 17, 5, 49, 2, 18, 223, 5, 1, 2, 0, 0, 18, 178, 1, 64, 17, 5, 49, 2, 18, 235, 5, 1, 2, 0, 0, 18, 180, 1, 64, 17, 5, 49, 2, 18, 247, 5, 1, 2, 0, 0, 18, 222, 3, 1, 2, 0, 1, 18, 68, 5, 48, 2, 18, 169, 21, 1, 2, 0, 0, 18, 198, 1, 48, 2, 18, 254, 5, 1, 2, 0, 0, 18, 193, 1, 48, 2, 18, 254, 5, 1, 2, 0, 0, 18, 219, 1, 48, 2, 18, 254, 5, 1, 2, 0, 0, 18, 214, 1, 48, 2, 18, 254, 5, 1, 2, 0, 0, 18, 208, 1, 48, 2, 18, 254, 5, 1, 2, 0, 0, 18, 203, 1, 65, 25, 6, 0, 31, 5, 0, 0, 0, 2, 31, 23, 6, 0, 0, 17, 32, 49, 2, 18, 255, 5, 23, 6, 0, 0, 17, 10, 49, 2, 18, 255, 5, 23, 6, 0, 0, 17, 9, 49, 2, 18, 255, 5, 23, 6, 0, 0, 17, 13, 49, 2, 18, 255, 5, 65, 64, 18, 3, 6, 1, 6, 0, 29, 17, 0, 5, 0, 0, 0, 2, 31, 23, 6, 0, 0, 17, 34, 50, 2, 18, 86, 6, 64, 18, 234, 6, 65, 23, 6, 0, 0, 17, 39, 50, 2, 18, 102, 6, 64, 18, 93, 7, 65, 23, 6, 0, 0, 17, 91, 50, 2, 18, 118, 6, 64, 18, 223, 7, 65, 5, 0, 0, 0, 2, 31, 25, 6, 0, 31, 23, 6, 0, 0, 17, 32, 50, 2, 18, 144, 6, 48, 2, 18, 225, 6, 23, 6, 0, 0, 17, 10, 50, 2, 18, 160, 6, 48, 2, 18, 225, 6, 23, 6, 0, 0, 17, 13, 50, 2, 18, 176, 6, 48, 2, 18, 225, 6, 23, 6, 0, 0, 17, 9, 50, 2, 18, 192, 6, 48, 2, 18, 225, 6, 23, 6, 0, 0, 17, 0, 50, 2, 18, 208, 6, 48, 2, 18, 225, 6, 4, 0, 4, 10, 29, 0, 0, 0, 25, 6, 0, 29, 48, 2, 18, 118, 6, 4, 0, 4, 10, 29, 0, 17, 0, 65, 5, 0, 0, 0, 2, 31, 25, 6, 0, 31, 4, 0, 4, 10, 29, 0, 0, 0, 25, 6, 0, 29, 23, 6, 0, 0, 17, 92, 50, 2, 18, 38, 7, 5, 0, 0, 0, 2, 31, 25, 6, 0, 31, 4, 0, 4, 10, 29, 0, 0, 0, 25, 6, 0, 29, 48, 2, 18, 234, 6, 23, 6, 0, 0, 17, 34, 50, 2, 18, 58, 7, 4, 0, 4, 10, 29, 0, 17, 0, 65, 24, 6, 0, 0, 0, 0, 50, 2, 18, 88, 7, 1, 2, 0, 0, 18, 10, 3, 1, 2, 0, 1, 18, 234, 6, 48, 2, 18, 169, 21, 48, 2, 18, 234, 6, 5, 0, 0, 0, 2, 31, 25, 6, 0, 31, 4, 0, 4, 10, 29, 0, 0, 0, 25, 6, 0, 29, 5, 0, 0, 0, 2, 31, 25, 6, 0, 31, 4, 0, 4, 10, 29, 0, 0, 0, 25, 6, 0, 29, 23, 6, 0, 0, 17, 92, 50, 2, 18, 170, 7, 5, 0, 0, 0, 2, 31, 25, 6, 0, 31, 4, 0, 4, 10, 29, 0, 0, 0, 25, 6, 0, 29, 5, 0, 0, 0, 2, 31, 25, 6, 0, 31, 4, 0, 4, 10, 29, 0, 0, 0, 25, 6, 0, 29, 23, 6, 0, 0, 17, 39, 49, 2, 18, 222, 7, 1, 2, 0, 0, 18, 10, 3, 1, 2, 0, 1, 18, 93, 7, 48, 2, 18, 169, 21, 65, 5, 0, 0, 0, 2, 31, 25, 6, 0, 31, 4, 0, 4, 10, 29, 0, 0, 0, 25, 6, 0, 29, 23, 6, 0, 0, 17, 93, 50, 2, 18, 9, 8, 4, 0, 4, 10, 29, 0, 17, 0, 65, 24, 6, 0, 0, 0, 0, 50, 2, 18, 39, 8, 1, 2, 0, 0, 18, 46, 3, 1, 2, 0, 1, 18, 234, 6, 48, 2, 18, 169, 21, 48, 2, 18, 223, 7, 64, 18, 54, 6, 1, 6, 0, 1, 0, 10, 1, 2, 0, 0, 18, 30, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 87, 8, 1, 2, 0, 28, 18, 246, 1, 64, 18, 77, 11, 65, 1, 2, 0, 0, 18, 37, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 120, 8, 1, 2, 0, 28, 18, 255, 1, 64, 18, 77, 11, 65, 1, 2, 0, 0, 18, 51, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 146, 8, 64, 18, 191, 11, 65, 1, 2, 0, 0, 18, 58, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 172, 8, 64, 18, 40, 12, 65, 1, 2, 0, 0, 18, 66, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 198, 8, 64, 18, 223, 12, 65, 1, 2, 0, 0, 18, 76, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 224, 8, 64, 18, 109, 14, 65, 1, 2, 0, 0, 18, 81, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 250, 8, 64, 18, 38, 15, 65, 1, 2, 0, 0, 18, 87, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 20, 9, 64, 18, 86, 16, 65, 1, 2, 0, 0, 18, 92, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 46, 9, 64, 18, 65, 17, 65, 1, 2, 0, 0, 18, 98, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 72, 9, 64, 18, 98, 17, 65, 1, 2, 0, 0, 18, 164, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 98, 9, 64, 18, 131, 17, 65, 1, 2, 0, 0, 18, 107, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 124, 9, 64, 18, 47, 18, 65, 1, 2, 0, 0, 18, 116, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 157, 9, 1, 2, 0, 0, 18, 116, 1, 64, 18, 97, 19, 65, 1, 2, 0, 0, 18, 125, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 190, 9, 1, 2, 0, 0, 18, 125, 1, 64, 18, 141, 19, 65, 1, 2, 0, 0, 18, 134, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 223, 9, 1, 2, 0, 0, 18, 166, 2, 64, 18, 185, 19, 65, 1, 2, 0, 0, 18, 137, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 0, 10, 1, 2, 0, 0, 18, 168, 2, 64, 18, 185, 19, 65, 1, 2, 0, 0, 18, 140, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 33, 10, 1, 2, 0, 0, 18, 171, 2, 64, 18, 185, 19, 65, 1, 2, 0, 0, 18, 143, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 66, 10, 1, 2, 0, 0, 18, 174, 2, 64, 18, 185, 19, 65, 1, 2, 0, 0, 18, 146, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 99, 10, 1, 2, 0, 0, 18, 177, 2, 64, 18, 185, 19, 65, 1, 2, 0, 0, 18, 149, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 132, 10, 1, 2, 0, 0, 18, 180, 2, 64, 18, 185, 19, 65, 1, 2, 0, 0, 18, 152, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 165, 10, 1, 2, 0, 0, 18, 183, 2, 64, 18, 185, 19, 65, 1, 2, 0, 0, 18, 155, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 198, 10, 1, 2, 0, 0, 18, 186, 2, 64, 18, 185, 19, 65, 1, 2, 0, 0, 18, 158, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 231, 10, 1, 2, 0, 0, 18, 189, 2, 64, 18, 185, 19, 65, 1, 2, 0, 0, 18, 161, 1, 64, 17, 5, 23, 6, 0, 0, 17, 0, 50, 2, 18, 8, 11, 1, 2, 0, 0, 18, 192, 2, 64, 18, 185, 19, 65, 1, 2, 0, 0, 18, 199, 3, 1, 2, 0, 1, 18, 44, 8, 48, 2, 18, 169, 21, 1, 2, 0, 0, 18, 183, 1, 64, 18, 247, 3, 64, 18, 54, 6, 1, 6, 0, 0, 0, 10, 64, 18, 247, 3, 4, 0, 2, 30, 17, 32, 25, 6, 0, 30, 64, 18, 54, 6, 1, 6, 0, 0, 0, 10, 64, 18, 247, 3, 65, 64, 18, 54, 6, 23, 0, 2, 10, 17, 123, 49, 2, 18, 111, 11, 1, 2, 0, 0, 18, 81, 3, 1, 2, 0, 1, 18, 77, 11, 50, 2, 18, 169, 21, 64, 18, 54, 6, 23, 0, 2, 10, 17, 125, 50, 2, 18, 131, 11, 48, 2, 18, 190, 11, 1, 6, 0, 0, 0, 28, 64, 18, 247, 3, 1, 6, 0, 0, 0, 10, 64, 18, 247, 3, 4, 0, 2, 30, 17, 32, 25, 6, 0, 30, 64, 18, 54, 6, 1, 6, 0, 0, 0, 10, 64, 18, 247, 3, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 48, 2, 18, 111, 11, 65, 64, 18, 54, 6, 23, 0, 2, 10, 17, 123, 49, 2, 18, 225, 11, 1, 2, 0, 0, 18, 81, 3, 1, 2, 0, 1, 18, 191, 11, 50, 2, 18, 169, 21, 64, 18, 54, 6, 23, 0, 2, 10, 17, 125, 50, 2, 18, 245, 11, 48, 2, 18, 39, 12, 1, 6, 0, 0, 0, 10, 64, 18, 247, 3, 1, 2, 0, 0, 18, 15, 2, 64, 18, 247, 3, 64, 18, 234, 6, 1, 6, 0, 0, 0, 10, 64, 18, 247, 3, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 48, 2, 18, 225, 11, 65, 64, 18, 54, 6, 23, 0, 2, 10, 17, 123, 49, 2, 18, 74, 12, 1, 2, 0, 0, 18, 81, 3, 1, 2, 0, 1, 18, 40, 12, 48, 2, 18, 169, 21, 64, 18, 54, 6, 23, 0, 2, 10, 17, 125, 50, 2, 18, 94, 12, 48, 2, 18, 130, 12, 1, 2, 0, 0, 18, 26, 2, 64, 18, 247, 3, 1, 6, 0, 0, 0, 10, 64, 18, 247, 3, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 48, 2, 18, 74, 12, 65, 5, 0, 0, 0, 2, 31, 23, 6, 0, 0, 17, 125, 50, 2, 18, 183, 12, 64, 18, 54, 6, 23, 6, 0, 29, 17, 1, 50, 2, 18, 178, 12, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 48, 2, 18, 222, 12, 48, 2, 18, 176, 13, 25, 6, 0, 31, 23, 6, 0, 0, 17, 64, 50, 2, 18, 207, 12, 64, 18, 44, 8, 48, 2, 18, 131, 12, 4, 0, 2, 30, 0, 0, 25, 6, 0, 30, 48, 2, 18, 131, 12, 65, 6, 6, 0, 131, 1, 6, 0, 131, 0, 130, 17, 6, 0, 130, 17, 8, 1, 6, 0, 0, 0, 27, 25, 6, 0, 27, 3, 6, 0, 1, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 92, 4, 64, 18, 68, 5, 6, 6, 0, 0, 64, 18, 27, 11, 7, 6, 0, 0, 6, 6, 0, 0, 64, 18, 54, 6, 23, 0, 2, 10, 17, 123, 49, 2, 18, 65, 13, 1, 2, 0, 0, 18, 81, 3, 1, 2, 0, 1, 18, 223, 12, 48, 2, 18, 169, 21, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 7, 6, 0, 0, 64, 18, 247, 3, 1, 2, 0, 0, 18, 225, 1, 64, 18, 247, 3, 3, 6, 0, 0, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 41, 4, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 64, 18, 131, 12, 1, 2, 0, 0, 18, 225, 1, 64, 18, 247, 3, 3, 6, 0, 0, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 41, 4, 4, 0, 2, 30, 17, 58, 25, 6, 0, 30, 1, 6, 0, 130, 0, 131, 7, 6, 0, 131, 65, 1, 2, 0, 0, 18, 69, 1, 1, 6, 0, 1, 0, 10, 64, 17, 5, 23, 6, 0, 0, 17, 0, 49, 2, 18, 222, 13, 1, 2, 0, 0, 18, 148, 3, 1, 2, 0, 1, 18, 176, 13, 48, 2, 18, 169, 21, 1, 2, 0, 0, 18, 188, 1, 64, 18, 247, 3, 1, 2, 0, 0, 18, 236, 1, 64, 18, 247, 3, 3, 6, 0, 0, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 41, 4, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 1, 2, 0, 0, 18, 225, 1, 64, 18, 247, 3, 3, 6, 0, 0, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 41, 4, 4, 0, 2, 30, 17, 58, 25, 6, 0, 30, 64, 18, 131, 12, 1, 2, 0, 0, 18, 236, 1, 64, 18, 247, 3, 3, 6, 0, 0, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 41, 4, 4, 0, 2, 30, 17, 58, 25, 6, 0, 30, 1, 6, 0, 130, 0, 131, 7, 6, 0, 131, 65, 6, 6, 0, 131, 1, 6, 0, 131, 0, 130, 17, 6, 0, 130, 17, 8, 1, 6, 0, 0, 0, 27, 25, 6, 0, 27, 3, 6, 0, 1, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 92, 4, 64, 18, 68, 5, 6, 6, 0, 0, 64, 18, 3, 6, 23, 0, 2, 31, 17, 123, 50, 2, 18, 185, 14, 7, 6, 0, 0, 48, 2, 18, 27, 13, 64, 18, 54, 6, 1, 6, 0, 0, 0, 10, 64, 18, 247, 3, 4, 0, 2, 30, 17, 32, 25, 6, 0, 30, 48, 2, 18, 161, 14, 5, 0, 0, 0, 2, 31, 25, 6, 0, 31, 23, 6, 0, 0, 17, 125, 50, 2, 18, 250, 14, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 48, 2, 18, 37, 15, 23, 6, 0, 0, 17, 64, 50, 2, 18, 22, 15, 6, 6, 0, 25, 64, 18, 44, 8, 7, 6, 0, 25, 48, 2, 18, 214, 14, 4, 0, 2, 30, 0, 0, 25, 6, 0, 30, 48, 2, 18, 214, 14, 65, 6, 6, 0, 131, 1, 6, 0, 131, 0, 130, 17, 6, 0, 130, 17, 8, 1, 6, 0, 0, 0, 26, 25, 6, 0, 26, 3, 6, 0, 1, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 92, 4, 3, 6, 0, 25, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 68, 5, 6, 6, 0, 0, 1, 2, 0, 0, 18, 36, 2, 64, 18, 247, 3, 3, 6, 0, 0, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 41, 4, 4, 0, 2, 30, 17, 58, 25, 6, 0, 30, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 64, 18, 27, 11, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 64, 18, 54, 6, 23, 0, 2, 31, 17, 123, 50, 2, 18, 201, 15, 1, 2, 0, 0, 18, 81, 3, 1, 2, 0, 1, 18, 38, 15, 48, 2, 18, 169, 21, 7, 6, 0, 0, 64, 18, 247, 3, 1, 2, 0, 0, 18, 50, 2, 64, 18, 247, 3, 3, 6, 0, 0, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 41, 4, 64, 18, 214, 14, 1, 2, 0, 0, 18, 188, 1, 64, 18, 247, 3, 1, 2, 0, 0, 18, 36, 2, 64, 18, 247, 3, 3, 6, 0, 0, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 41, 4, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 1, 2, 0, 0, 18, 50, 2, 64, 18, 247, 3, 3, 6, 0, 0, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 41, 4, 4, 0, 2, 30, 17, 58, 25, 6, 0, 30, 1, 6, 0, 130, 0, 131, 7, 6, 0, 131, 65, 6, 6, 0, 131, 1, 6, 0, 131, 0, 130, 17, 6, 0, 130, 17, 8, 1, 6, 0, 0, 0, 26, 25, 6, 0, 26, 3, 6, 0, 1, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 92, 4, 3, 6, 0, 25, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 1, 2, 0, 0, 18, 36, 2, 64, 18, 247, 3, 3, 6, 0, 0, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 41, 4, 4, 0, 2, 30, 17, 58, 25, 6, 0, 30, 64, 18, 54, 6, 23, 0, 2, 10, 17, 123, 49, 2, 18, 217, 16, 1, 2, 0, 0, 18, 81, 3, 1, 2, 0, 1, 18, 38, 15, 48, 2, 18, 169, 21, 64, 18, 214, 14, 1, 2, 0, 0, 18, 188, 1, 64, 18, 247, 3, 1, 2, 0, 0, 18, 36, 2, 64, 18, 247, 3, 3, 6, 0, 0, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 41, 4, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 1, 2, 0, 0, 18, 50, 2, 64, 18, 247, 3, 3, 6, 0, 0, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 64, 18, 41, 4, 4, 0, 2, 30, 17, 58, 25, 6, 0, 30, 1, 6, 0, 130, 0, 131, 7, 6, 0, 131, 65, 1, 2, 0, 0, 18, 188, 1, 64, 18, 247, 3, 1, 2, 0, 0, 18, 50, 2, 64, 18, 247, 3, 1, 6, 0, 0, 0, 25, 64, 18, 41, 4, 65, 1, 2, 0, 0, 18, 188, 1, 64, 18, 247, 3, 1, 2, 0, 0, 18, 36, 2, 64, 18, 247, 3, 1, 6, 0, 0, 0, 25, 64, 18, 41, 4, 65, 64, 18, 54, 6, 23, 0, 2, 10, 17, 123, 50, 2, 18, 165, 17, 1, 2, 0, 0, 18, 125, 3, 1, 2, 0, 1, 18, 131, 17, 48, 2, 18, 169, 21, 1, 6, 0, 0, 0, 10, 64, 18, 247, 3, 4, 0, 2, 30, 17, 58, 25, 6, 0, 30, 1, 2, 0, 0, 18, 62, 2, 64, 18, 247, 3, 64, 18, 54, 6, 23, 0, 2, 10, 17, 123, 49, 2, 18, 230, 17, 1, 2, 0, 0, 18, 81, 3, 1, 2, 0, 1, 18, 131, 17, 48, 2, 18, 169, 21, 5, 0, 0, 0, 2, 31, 25, 6, 0, 31, 23, 6, 0, 0, 17, 125, 50, 2, 18, 0, 18, 48, 2, 18, 35, 18, 23, 6, 0, 0, 17, 64, 50, 2, 18, 20, 18, 64, 18, 44, 8, 48, 2, 18, 230, 17, 4, 0, 2, 30, 0, 0, 25, 6, 0, 30, 48, 2, 18, 230, 17, 1, 2, 0, 0, 18, 105, 2, 64, 18, 247, 3, 65, 1, 2, 0, 0, 18, 149, 2, 64, 18, 247, 3, 64, 18, 54, 6, 1, 6, 0, 0, 0, 10, 64, 18, 198, 4, 24, 6, 0, 0, 0, 0, 24, 6, 0, 0, 0, 0, 50, 2, 18, 108, 18, 1, 2, 0, 0, 18, 169, 3, 1, 2, 0, 1, 18, 47, 18, 48, 2, 18, 169, 21, 23, 6, 0, 0, 17, 1, 50, 2, 18, 131, 18, 1, 2, 0, 0, 18, 166, 2, 48, 2, 18, 92, 19, 23, 6, 0, 0, 17, 2, 50, 2, 18, 154, 18, 1, 2, 0, 0, 18, 168, 2, 48, 2, 18, 92, 19, 23, 6, 0, 0, 17, 3, 50, 2, 18, 177, 18, 1, 2, 0, 0, 18, 171, 2, 48, 2, 18, 92, 19, 23, 6, 0, 0, 17, 4, 50, 2, 18, 200, 18, 1, 2, 0, 0, 18, 174, 2, 48, 2, 18, 92, 19, 23, 6, 0, 0, 17, 5, 50, 2, 18, 223, 18, 1, 2, 0, 0, 18, 177, 2, 48, 2, 18, 92, 19, 23, 6, 0, 0, 17, 6, 50, 2, 18, 246, 18, 1, 2, 0, 0, 18, 180, 2, 48, 2, 18, 92, 19, 23, 6, 0, 0, 17, 7, 50, 2, 18, 13, 19, 1, 2, 0, 0, 18, 183, 2, 48, 2, 18, 92, 19, 23, 6, 0, 0, 17, 8, 50, 2, 18, 36, 19, 1, 2, 0, 0, 18, 186, 2, 48, 2, 18, 92, 19, 23, 6, 0, 0, 17, 9, 50, 2, 18, 59, 19, 1, 2, 0, 0, 18, 189, 2, 48, 2, 18, 92, 19, 23, 6, 0, 0, 17, 10, 50, 2, 18, 82, 19, 1, 2, 0, 0, 18, 192, 2, 48, 2, 18, 92, 19, 48, 2, 18, 92, 19, 48, 2, 18, 108, 18, 64, 18, 247, 3, 65, 1, 2, 0, 0, 18, 84, 2, 64, 18, 247, 3, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 1, 2, 0, 0, 18, 25, 1, 64, 18, 247, 3, 1, 2, 0, 0, 18, 93, 2, 64, 18, 247, 3, 65, 1, 2, 0, 0, 18, 129, 2, 64, 18, 247, 3, 4, 0, 2, 30, 17, 10, 25, 6, 0, 30, 1, 2, 0, 0, 18, 25, 1, 64, 18, 247, 3, 1, 2, 0, 0, 18, 141, 2, 64, 18, 247, 3, 65, 6, 6, 0, 0, 1, 2, 0, 0, 18, 158, 2, 64, 18, 247, 3, 7, 6, 0, 0, 64, 18, 247, 3, 4, 0, 2, 30, 17, 93, 25, 6, 0, 30, 4, 0, 2, 30, 17, 32, 25, 6, 0, 30, 65, 64, 18, 242, 19, 64, 18, 19, 21, 64, 18, 81, 21, 255, 64, 18, 3, 20, 64, 18, 24, 20, 64, 18, 53, 20, 64, 18, 82, 20, 65, 1, 6, 0, 0, 17, 16, 1, 6, 0, 1, 18, 0, 1, 240, 1, 6, 0, 10, 0, 0, 65, 1, 6, 0, 0, 17, 17, 1, 6, 0, 1, 19, 0, 0, 1, 0, 240, 1, 6, 0, 11, 0, 0, 1, 6, 0, 31, 0, 0, 65, 1, 6, 0, 0, 17, 17, 1, 6, 0, 1, 19, 0, 0, 1, 0, 240, 1, 6, 0, 12, 0, 0, 1, 6, 0, 30, 0, 0, 65, 5, 6, 0, 0, 3, 131, 248, 255, 255, 255, 255, 255, 255, 255, 23, 6, 0, 0, 17, 2, 49, 2, 18, 126, 20, 1, 2, 0, 0, 18, 195, 2, 1, 2, 0, 1, 18, 82, 20, 48, 2, 18, 169, 21, 5, 6, 0, 0, 3, 131, 240, 255, 255, 255, 255, 255, 255, 255, 64, 17, 100, 1, 6, 0, 2, 0, 0, 1, 6, 0, 0, 17, 1, 5, 6, 0, 1, 3, 131, 240, 255, 255, 255, 255, 255, 255, 255, 1, 6, 0, 3, 17, 0, 240, 23, 1, 0, 0, 17, 255, 50, 2, 18, 206, 20, 1, 2, 0, 0, 18, 219, 2, 1, 2, 0, 1, 18, 82, 20, 48, 2, 18, 169, 21, 1, 6, 0, 1, 0, 0, 1, 6, 0, 0, 17, 3, 1, 6, 0, 2, 0, 31, 1, 6, 0, 3, 19, 0, 0, 1, 0, 240, 23, 6, 0, 0, 19, 0, 0, 1, 0, 50, 2, 18, 11, 21, 1, 2, 0, 0, 18, 244, 2, 1, 2, 0, 1, 18, 82, 20, 48, 2, 18, 169, 21, 1, 6, 0, 0, 17, 2, 240, 65, 5, 0, 0, 0, 2, 31, 25, 6, 0, 31, 23, 6, 0, 0, 17, 64, 50, 2, 18, 49, 21, 64, 18, 44, 8, 48, 2, 18, 19, 21, 4, 0, 2, 30, 0, 0, 25, 6, 0, 30, 24, 6, 0, 0, 0, 0, 50, 2, 18, 75, 21, 48, 2, 18, 80, 21, 48, 2, 18, 19, 21, 65, 1, 6, 0, 0, 17, 1, 1, 2, 0, 1, 18, 19, 1, 1, 6, 0, 2, 17, 5, 1, 6, 0, 3, 17, 1, 33, 6, 0, 3, 17, 64, 33, 6, 0, 3, 18, 0, 2, 240, 1, 6, 0, 1, 0, 0, 1, 6, 0, 0, 17, 4, 1, 6, 0, 2, 0, 12, 3, 6, 0, 3, 7, 30, 12, 0, 255, 255, 255, 255, 255, 255, 255, 255, 240, 1, 6, 0, 0, 17, 2, 240, 1, 6, 0, 0, 17, 0, 65, 64, 18, 177, 0, 1, 6, 0, 0, 17, 1, 255]

@@ -1,0 +1,178 @@
+#+TITLE: Astra Language Specification
+#+AUTHOR: rippo
+#+DATE: 2026-02-21
+
+* Astra Project Overview
+Astraは、低レイヤーの制御と高レイヤーの表現力を両立するための
+セルフホスティング・コンパイラ・プロジェクト。
+
+* Astra 0.X
+** Astra 0.0
+アセンブリに =@define=, =@global_define= マクロ展開機能を追加したスーパーセット。
+
+*** @define, @global_define
+=@define { <lhs> <rhs> }= 形式の宣言をサポート。
+    #+BEGIN_SRC
+      @define {
+          ANCHOR 64  
+          TOKEN_SIZE 64
+      }
+
+      @global_define {
+          STDIN 0
+          STDOUT 1
+          STDERR 2
+      }
+
+    #+END_SRC
+
+** Astra 0.1
+Astra 0.0 に =@if= マクロ展開機能を追加したスーパーセット。
+ネストに未対応。
+
+*** @if 
+=@if <op> <lhs> <rhs> { ... }= 形式の条件分岐をサポート。
+    #+BEGIN_SRC astra
+      @if == %R0 10 {
+          MOV %R1 1
+      }
+    #+END_SRC
+    
+** Astra 0.2
+Astra 0.0 に =@if= マクロ展開機能を追加したスーパーセット。
+ネストに対応。
+
+** Astra 0.3
+Astra 0.0 に =@while= マクロ展開機能を追加したスーパーセット。
+
+*** @while
+=@while <op> <lhs> <rhs> {...}= 形式の繰り返しをサポート。
+    #+BEGIN_SRC
+      MOV %R0 0
+      @while < %R0 10 {
+          INC %R0
+      }
+    #+END_SRC
+    
+* Astra 1.X
+** Astra 1.0
+Astra 0.X 系を統合、機能追加をした仕様。
+
+*** @define, @global_define, @string
+=@define { <lhs> <rhs> }= 形式の宣言をサポート。
+    #+BEGIN_SRC
+      @define {
+          ANCHOR 64  
+          TOKEN_SIZE 64
+      }
+      
+      @global_define {
+          STDIN 0
+          STDOUT 1
+          STDERR 2
+      }
+      
+      @string {
+          error_msg "Error"
+      }
+    #+END_SRC
+
+
+
+*** @if-else
+=@if <op> <lhs> <rhs> { ... }[else{ ... }]= 形式の条件分岐をサポート。
+    #+BEGIN_SRC
+      @if == %R0 10 {
+          MOV %R1 1
+      }else{
+          MOV %R1 10
+      }
+    #+END_SRC
+
+*** @while
+=@while <op> <lhs> <rhs> {...}= 形式の繰り返しをサポート。
+@break, @continueに対応。
+    #+BEGIN_SRC
+      MOV %R0 0
+      @while < %R0 10 {
+          INC %R0
+      }
+    #+END_SRC
+    
+*** @loop
+=@loop {...}= 形式の繰り返しをサポート。
+@break, @continueに対応。
+    #+BEGIN_SRC
+      MOV %R0 0
+      @loop {
+          @if >= %R0 10 {
+              @break
+          }
+          INC %R0
+      }
+    #+END_SRC
+** Astra 1.1
+Astra 1.0 の言語仕様を用いて Astra1.0 自身を記述したバージョン。
+
+** Astra 1.2
+Astra 1.1 に =@embed64= マクロ展開機能を追加したスーパーセット。
+
+*** @embed64
+=@embed64 {...}= 形式の埋め込みをサポート。
+    #+BEGIN_SRC
+      @embed64 {
+          64
+          32
+      }
+    #+END_SRC
+
+* Astra 2.X
+** Astra 2.0
+Astra 1.2 に =@fn= マクロ展開機能を追加したスーパーセット。
+
+*** @fn
+=@fn <name> {...}= 形式の関数宣言をサポート。
+    #+BEGIN_SRC
+      @fn add {
+          ADD %R0 %R1
+      }
+    #+END_SRC
+
+** Astra 2.1
+Astra 2.0 に =@allocate= , =@v= マクロ展開機能を追加したスーパーセット。
+
+*** @allocate
+=@allocate <count>= 形式のスタック変数の宣言をサポート。
+    #+BEGIN_SRC
+      @fn add {
+          @allocate 1
+      }
+    #+END_SRC
+
+*** @v
+=@v<count>= 形式のスタック変数のアクセスをサポート。
+    #+BEGIN_SRC
+      @fn add {
+          @allocate 1
+          STORE @v0 42
+      }
+    #+END_SRC
+
+** Astra 2.2
+Astra 2.1 に =@when= マクロ展開機能を追加したスーパーセット。
+
+*** @when
+=@when <op> <instruction> <lhs> <rhs> {...}[else{...}]= 形式の条件分岐をサポート。
+    #+BEGIN_SRC
+      @when == CMP.i8 %R0 -1 {
+          ...
+      }else{
+          ...
+      }
+    #+END_SRC
+    
+** Astra 2.3
+Astra 2.2 に =@prologue= , =@epilogue= マクロ展開機能を追加したスーパーセット。
+
+*** @prologue, @epilogue
+関数フレーム処理の展開をサポート。

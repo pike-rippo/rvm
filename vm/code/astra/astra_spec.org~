@@ -1,0 +1,62 @@
+#+TITLE: Astra Language Specification
+#+AUTHOR: rippo
+#+DATE: 2026-02-21
+
+* Astra Project Overview
+Astraは、低レイヤーの制御と高レイヤーの表現力を両立するための
+セルフホスティング・コンパイラ・プロジェクト。
+
+* Astra 0.X
+** Astra 0.0
+アセンブリに =@define=, =@global_define= マクロ展開機能を追加したサブセット。
+
+*** @define, @global_define
+=@define { <lhs> <rhs> }= 形式の宣言をサポート。
+    #+BEGIN_SRC
+      @define {
+          ANCHOR 64  
+          TOKEN_SIZE 64
+      }
+    #+END_SRC
+
+** Astra 0.1
+アストラ0.0に =@if= マクロ展開機能を追加したサブセット。
+ネストに未対応。
+
+*** @if 
+=@if <op> <lhs> <rhs> { ... }= 形式の条件分岐をサポート。
+    #+BEGIN_SRC astra
+      @if == %R0 10 {
+          MOV %R1 1
+      }
+    #+END_SRC
+    
+** Astra 0.2
+アストラ0.0に =@if= マクロ展開機能を追加したサブセット。
+ネストに対応。
+
+** Astra 0.3
+アストラ0.0に =@while= マクロ展開機能を追加したサブセット。
+
+*** @while
+=@while <op> <lhs> <rhs> {...}= 形式の繰り返しをサポート。
+    #+BEGIN_SRC
+      MOV %R0 0
+      @while < %R0 10 {
+          INC %R0
+      }
+    #+END_SRC
+    
+* Astra 1.X
+** Astra 1.0
+Astra 0.X 系を統合、機能追加をした仕様。
+
+*** @if-else
+=@if <op> <lhs> <rhs> { ... }[else{ ... }]= 形式の条件分岐をサポート。
+    #+BEGIN_SRC
+      @if == %R0 10 {
+          MOV %R1 1
+      }else{
+          MOV %R1 10
+      }
+    #+END_SRC

@@ -1,0 +1,46 @@
+main:
+    HALT
+
+
+f1:
+    MOV %R0 0
+    __LOOP_START_00000000:
+CMP %R0 0
+JNZ __LOOP_END_00000000
+        MOV %R0 1
+    
+JMP __LOOP_START_00000000
+__LOOP_END_00000000:
+
+    
+    TEST %R0 %R0 
+JNZ __IF_ELSE_00000000
+
+        MOV %R0 1
+    
+__IF_ELSE_00000000:
+    __LOOP_START_00000001:
+        TEST %R0 %R0 
+JNZ __IF_ELSE_00000001
+
+            JMP __LOOP_END_00000001
+        
+__IF_ELSE_00000001:
+        CMP %R0 '{'
+JEZ __IF_ELSE_00000002
+
+            JMP __LOOP_START_00000001
+        
+__IF_ELSE_00000002:
+    
+JMP __LOOP_START_00000001
+__LOOP_END_00000001:
+    RET
+
+f2:
+PUSH %FP
+MOV %FP %SP
+    MOV %R0 0
+MOV %SP %FP
+POP %FP
+RET
